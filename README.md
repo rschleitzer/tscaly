@@ -57,6 +57,31 @@ TSCALY_STAGE=2 packages/tscaly/tests/run.sh
 all of VS Code with tsc, tsgo and this port, and says what was measured,
 when, and what it cost — memory included.
 
+## Books
+
+Three handbooks, one DocBook document in [`book/`](book/README.md):
+*Installation* (what is needed, building the compiler, a first run, the
+suite), the *User's Guide* (the program as it is, what is ported and what
+is not, how its answers and its speed compare with the original's) and the
+*Developer's Guide* (how the port is made, and what must hold when it is
+changed). [dazzle](https://github.com/rschleitzer/dazzle) sets them, with
+the outfit for DocBook of a [dazy](https://github.com/rschleitzer/dazy)
+checkout beside this repository (or the one `OUTFIT` names, its
+`docbook/outfit.py`):
+
+```sh
+book/tools/set.sh pdf out                    # out/tscaly-install.pdf, tscaly-user.pdf, tscaly-developer.pdf
+SET_PDFS=.. book/tools/set.sh html out/html  # the pages of all three, index.html first
+```
+
+The commands the books show with their output are examples, and a script
+runs them again with the compiler built above and holds what they give
+against what the books show:
+
+```sh
+TSCALY=./tscaly_exec book/examples/run.sh
+```
+
 ## Layout and license
 
 The sources are in `packages/tscaly/0.2.0/`; origin, the pinned upstream

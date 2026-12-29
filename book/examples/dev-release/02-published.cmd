@@ -1,0 +1,1 @@
+cat ../../../packages/tscaly/published

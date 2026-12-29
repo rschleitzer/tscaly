@@ -1,0 +1,3 @@
+const squares = [1, 2, 3].map(n => n * n);
+
+console.log(squares.join(", "));

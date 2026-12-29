@@ -1,0 +1,1 @@
+find ../../../packages/tscaly/_submodules/typescript-go/testdata/tests/cases/compiler ../../../packages/tscaly/_submodules/typescript-go/testdata/tests/cases/conformance -name '*.ts' -o -name '*.tsx' | grep -c .

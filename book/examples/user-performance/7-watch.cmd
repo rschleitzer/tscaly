@@ -1,0 +1,1 @@
+../../../packages/tscaly/tools/bench/runwatch.sh small 60 2000 -- tscaly_exec --bench-batch small.scenario | sed 's/elapsed=.*/elapsed=.../'; ls small.*; rm small.mem small.out small.time small.status

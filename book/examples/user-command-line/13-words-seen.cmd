@@ -1,0 +1,1 @@
+cat -vt words.scenario

@@ -1,0 +1,1 @@
+TSCALY_CHECKERS=1 tscaly_exec --bench-batch small.scenario > one.out; TSCALY_CHECKERS=4 tscaly_exec --bench-batch small.scenario > four.out; cmp one.out four.out && echo the same bytes; rm one.out four.out

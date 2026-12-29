@@ -1,0 +1,1 @@
+python3 ../../../packages/tscaly/tests/casedriver.py --binary "$(command -v tscaly_exec)" --filter tsc/commandLine | sed -n 2,3p; python3 ../../../packages/tscaly/tests/casedriver.py --binary "$(command -v tscaly_exec)" --filter tsc/commandLine | grep stops
