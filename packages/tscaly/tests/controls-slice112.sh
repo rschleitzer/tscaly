@@ -18,7 +18,7 @@
 #        that does not exist. The note said check_source_element_worker *reports
 #        `check-jsdoc-comments` and RETURNS for any node that [carries JSDoc]*;
 #        check_jsdoc_comment stops for a @link and for nothing else. Two TS8024 lines
-#        went missing the moment `conformance_jsdoc_jsdocParamTag` completed. §3.5p, and
+#        went missing the moment `conformance_jsdoc_jsdocParamTag` completed. The rule, and
 #        the lesson is narrower than the usual one: **a proof about a GATE is only as
 #        good as the gate's own condition, which this one named without reading.**
 #   g12  the type printer answered `(Missing)` for the JSDoc reparser's `@this`
@@ -27,12 +27,12 @@
 #        DIAGNOSTIC and wrong in the emit printer, where a synthesized node prints its
 #        own text.
 #
-# ★★ WHAT HAS NO ROW, and it is one sentence rather than five (§3.5v-budget): the
+# ★★ WHAT HAS NO ROW, and it is one sentence rather than five: the
 # ASYNC and GENERATOR halves of this chapter. Every arm of both is a stop —
 # checkAwaitedType, createPromiseReturnType, checkAndAggregateYieldOperandTypes,
 # getIterationTypeOfGeneratorFunctionReturnType, GetPromisedTypeOfPromise — because
 # each needs the awaited or the iteration dimension, and createPromiseType additionally
-# needs the global `Promise` (§3.11). A row that patches a stop into a different stop
+# needs the global `Promise`. A row that patches a stop into a different stop
 # measures the battery, not the port.
 #
 # ★★ AND NEITHER DOES THE WIDENING CONTEXT. getSiblingsOfContext, getPropertiesOfContext

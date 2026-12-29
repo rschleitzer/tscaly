@@ -37,7 +37,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule. The
 # recorded verdicts are stage 1's.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s
 #   packages/tscaly/tests/controls-slice78.sh 2>&1 | tee /tmp/battery78.log
@@ -532,7 +532,7 @@ import sys
 p = sys.argv[1]; s = open(p).read()
 # ★ THE HERITAGE SITES — @implements' two and @augments' one. PREDICTION: measured.
 # A heritage clause's own parent is what checkClassHeritageClauses reads, and the
-# extends chapter is still a stop (§3.5du), so a silence here is very likely
+# extends chapter is still a stop, so a silence here is very likely
 # UNCOVERED-behind-a-stop rather than unreachable — which is a thing to write down
 # rather than a colour.
 old = """                        types.add(this.add_deep_clone_reparse(class_name))

@@ -729,7 +729,7 @@ class Store:
 # ★★★ WHY THIS EXISTS (slice 190). `run.sh` writes `tests/out/run.db` and the store is
 # CREATED, i.e. the previous one is unlinked — so the first stage-1 gate run of a slice
 # destroys the stage-2 verdicts the slice was planned from, and with them the only thing
-# that can answer *which units changed verdict*. §3.5go and §3.5hh both say the same
+# that can answer *which units changed verdict*. The notes of two slices say the same
 # sentence from the other end: three totals cannot rule out a MATCH → FAIL, and the
 # transition set is what does. It costs one extra stage-2 run when the baseline is gone
 # and nothing at all when it was written out first.

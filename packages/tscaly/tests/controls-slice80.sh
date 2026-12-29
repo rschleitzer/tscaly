@@ -17,9 +17,9 @@
 # type IDENTITY, and nothing in this port PRINTS an object type: type_to_string's
 # tail records `type-to-string` and answers false. So g09, g12, g13 and g15 each
 # break a real decision and come back silent, and each carries the reader that would
-# make it observable (§3.5ao). g05, g10, g11 and g14 are silent for three further
+# make it observable. g05, g10, g11 and g14 are silent for three further
 # reasons — a guard that cannot fire twice, a walk that cannot report, and a JS
-# spelling this corpus does not hold — which is §3.5v's four kinds, all four present
+# spelling this corpus does not hold — which is the four kinds, all four present
 # in one battery.
 #
 # ★★★ TWO PREDICTIONS WERE WRONG, g10 AND g11, AND THEY ARE THE SAME MISTAKE. Both
@@ -44,7 +44,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule. The
 # recorded verdicts are stage 1's.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s
 #   packages/tscaly/tests/controls-slice80.sh 2>&1 | tee /tmp/battery80.log

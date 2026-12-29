@@ -8,7 +8,7 @@
 // were both unreachable while every caller carried NeverAsciiEscape; this slice
 // added the caller that does not, and one unit of 18 391 said so
 // (`submodule_compiler_enumWithUnicodeEscape1`). Nothing at stage 1 could: no
-// fixture in the corpus had a non-ASCII enum member name. §3.5p, measured.
+// fixture in the corpus had a non-ASCII enum member name. The rule, measured.
 enum E {
   'gold ✰',
   'a b' = 2,

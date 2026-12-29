@@ -24,7 +24,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule. The
 # recorded verdicts below are stage 1's.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s
 #   packages/tscaly/tests/controls-slice73.sh 2>&1 | tee /tmp/battery73.log
@@ -634,7 +634,7 @@ p = sys.argv[1]; s = open(p).read()
 # symbol_name_equals compares the bytes without comparing the LENGTH first.
 # PREDICTION: diagcheck RED — a static member whose name merely STARTS with
 # `prototype` would report, and the corpus is what says whether one exists; if
-# nothing moves, the guard is the shape rule §3.5's name comparisons keep and this
+# nothing moves, the guard is the shape rule the name comparisons keep and this
 # row is a measurement of the corpus rather than of the port.
 old = """        if Symbol.name_len_of(s) <> len
             return false

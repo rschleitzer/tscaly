@@ -13,7 +13,7 @@
 # ★★★ AND IT IS NOT A COUNTDOWN. A slice removes one chapter and REVEALS others: slice
 # 108 removed `is-untyped-function-call` and added `infer-type-arguments` and
 # `report-call-resolution-errors`, a net +1 on the frontier. So the chapter count is the
-# current FRONTIER, never a number of slices remaining, and §3.5v's rule applies — the
+# current FRONTIER, never a number of slices remaining, and the rule applies — the
 # cause generalises, the magnitude does not.
 #
 # Usage (needs a run.sh tree; TSCALY_STAGE=2 for the whole submodule corpus):

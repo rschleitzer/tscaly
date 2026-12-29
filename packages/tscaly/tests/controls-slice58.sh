@@ -37,7 +37,7 @@
 # ★ Every patch is dry-run against a COPY of the tree before the battery is spent,
 # which is slice 57's lesson: an anchor that matches twice costs the whole run.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice58.sh 2>&1 | tee /tmp/battery58.log
@@ -463,7 +463,7 @@ PY
 cat > "$PATCHDIR/a01.py" <<'PY'
 import sys
 p = sys.argv[1]; s = open(p).read()
-# ★★★ get_external_module_name loses its ImportEqualsDeclaration arm — §3.5br's
+# ★★★ get_external_module_name loses its ImportEqualsDeclaration arm — the
 # narrowing, performed deliberately so the cost of it is a number rather than an
 # argument. `import c = require(m)` then answers null, the check returns at its
 # first line, and both the TS1141 on that line and the TS2439 on the `/rooted`

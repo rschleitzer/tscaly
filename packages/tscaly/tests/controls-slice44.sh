@@ -75,12 +75,12 @@
 # the marker at all (drop that and `0x10` is NaN).
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs - §3.5y):
+# nothing may edit the tree while it runs - the rule):
 #
 #   packages/tscaly/tests/controls-slice44.sh 2>&1 | tee /tmp/battery44.log
 #
 # 1 baseline + 16 controls = 17 runs, about 25 minutes on an idle box. ★If it
-# takes hours, read §3.5ck before suspecting the battery.
+# takes hours, look at the machine before suspecting the battery.
 
 set -u
 cd "$(dirname "$0")/../../.."

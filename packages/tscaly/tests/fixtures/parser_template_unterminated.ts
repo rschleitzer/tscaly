@@ -1,7 +1,7 @@
 // Unterminated is NOT under shouldEmitInvalidEscapeError:
 // scanTemplateAndSetTokenValue reports Unterminated_template_literal on every
 // call, INCLUDING the very call that suppresses the escape errors. Two flags,
-// one function, opposite answers — the other half of §3.5z.
+// one function, opposite answers — the other half of the rule.
 //
 // ★ This file MATCHES since slice 13b, where it used to be permanently unported:
 // the scanner reports the diagnostic now instead of the parser standing in for it

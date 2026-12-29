@@ -15,7 +15,7 @@
 #   g06  the early return before the module-exports branch put back — the lift's own
 #        product, which is TS2323 and the second TS2307 of an `export * from`.
 #
-# ★★★ AND ONE SENTENCE REPLACES A DOZEN ROWS, which is §3.5v-budget's rule applied to
+# ★★★ AND ONE SENTENCE REPLACES A DOZEN ROWS, which is the rule applied to
 # a measurement rather than to an estimate: **under this harness no module specifier
 # can ever resolve.** `tryFindAmbientModule` looks the QUOTED name up in globals,
 # which needs the ambient module to be declared in a SCRIPT file — and any import
@@ -58,7 +58,7 @@
 #        getSymbolFlagsEx and getResolvedSymbol all report.
 #   g12  ONE ARRIVAL, on `fixtures_checker_merged_declaration_alias` — a pin SLICE 65
 #        wrote for exactly this hole, and whose own header predicts this verdict:
-#        *"Answering DeclarationSpacesNone instead would be §3.5bk's silent wrong
+#        *"Answering DeclarationSpacesNone instead would be the silent wrong
 #        answer: no space means no intersection means no report."* Both the right and
 #        the wrong answer are silent in that unit, so no row can redden it; what the
 #        slice buys is that the arm computes the union instead of answering None.

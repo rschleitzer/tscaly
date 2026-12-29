@@ -9,7 +9,7 @@
 # changes column, and a unit is matched only when its check runs to the END — so
 # a slice that ports three arms of a sixty-arm switch changes the TAG in the
 # unported column and not the counts: matched stays 9 of 1 042 across everything
-# below. §3.5v's fourth kind of ungated row, and the answer to it is an INSTRUMENT
+# below. The fourth kind of ungated row, and the answer to it is an INSTRUMENT
 # again:
 #
 #   c1..c2   patched through ctl.sh, measured by the five yardsticks' counters —
@@ -35,7 +35,7 @@
 # directory, points diagcheck's `BIN` at it, leaves tests/out alone, restores the
 # source and PROVES the restore with `cmp`.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice48.sh 2>&1 | tee /tmp/battery48.log

@@ -6,7 +6,7 @@
 // machinery whose effect crosses the boundary the yardstick can see: it can take
 // the comment part COUNT to zero, and a JSDocText node exists only when the count
 // is not zero. The rest of the margin arithmetic changes a part's TEXT, which
-// this port does not store — see CLAUDE.md's control table.
+// this port does not store.
 
 /**
  * prose one

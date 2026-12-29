@@ -1,5 +1,5 @@
 // Slice 55. A DEFERRED WITNESS, in checker_variable_ambient_initializer_enum_ref's
-// shape (§3.5cy): every line here is a diagnostic checkParameter is ported for and
+// shape: every line here is a diagnostic checkParameter is ported for and
 // this port cannot reach, and the file is here so that the slice which lands the
 // hosts MEASURES them instead of discovering them as a diff.
 //

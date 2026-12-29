@@ -21,7 +21,7 @@
 # prefixing helper, and nothing produced one until the JSON arm and the unnamed
 # default export did. The row re-breaks it.
 #
-# ★ THREE rows come back UNGATED and each says WHICH of §3.5v's four reasons it is.
+# ★ THREE rows come back UNGATED and each says WHICH of the four reasons it is.
 # c12 (is_ambient_module) and c13 (the ALIAS arm) are unreachable-by-construction
 # while the module and the import/export bind arms are unported. c7 is the
 # interesting one: it was predicted RED and is UNGATED-because-indistinguishable —
@@ -36,7 +36,7 @@
 # unreachability claim expired with this slice.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice28.sh 2>&1 | tee /tmp/battery28.log
 #
@@ -139,7 +139,7 @@ SPEC
 # an arm that cannot change an answer TODAY, because the only way past it is a
 # top-level statement with an export modifier, an import/export declaration or an
 # `import.meta` — and the JSON grammar produces exactly one ExpressionStatement.
-# UNGATED-because-indistinguishable (§3.5v's third reason), not because the port is
+# UNGATED-because-indistinguishable (the third reason), not because the port is
 # insensitive to the claim. It stays because the arm is the reference's; what would
 # make it observable is a JSON parse that can produce a module indicator, which is
 # a change to the second grammar and not to the binder.

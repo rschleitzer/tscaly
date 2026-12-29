@@ -33,7 +33,7 @@
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice95.sh 2>&1 | tee /tmp/battery95.log
@@ -167,7 +167,7 @@ trefpin_of() {
 # WHITESPACE, the stage-2 corpus holds one unit whose name contains a space, and
 # from it onward the `-n 2` pairing shifts by one — which redirects the dumper's
 # stdout INTO A CORPUS FILE. Invisible at stage 1, where no unit path has a space.
-# See §3.5eu finding nine.
+#
 trefgate() {
   local i=0 u
   rm -rf "$WORK/tout" "$WORK/tpairs"; mkdir -p "$WORK/tout"
@@ -420,7 +420,7 @@ P['h05'] = ('''# resolve_entity_name is called with NO message, i.e. resolve_nam
 # resolve-name-not-found row this slice made the corpus head — 720 events — with
 # the TREFGATE unmoved, because a miss answers null either way. The row that
 # separates *the wall* from *the report at the wall*, and the one that prices
-# §3.11 from this chapter's side.''',
+# the globals table from this chapter's side.''',
 '''old = """                if meaning = SymbolFlagsNamespace
                     set message: DiagCannot_find_namespace_0
                 else
@@ -492,7 +492,7 @@ P['h10'] = ('''# The `as const` arm removed — is_const_type_reference forced f
 # get_type_from_type_reference. PREDICTION: UNGATED with an argument: `x as const`
 # reaches this function only through an ASSERTION parent, and the assertion
 # chapter stops one level up, so the arm has no input at either stage. It is the
-# arm §3.5en's finding two says must be a stop rather than an omission.''',
+# arm the finding two says must be a stop rather than an omission.''',
 '''old = """        let mark this.unported_mark()
         let jd this.get_intended_type_from_jsdoc_type_reference(node)"""
 new = """        if false

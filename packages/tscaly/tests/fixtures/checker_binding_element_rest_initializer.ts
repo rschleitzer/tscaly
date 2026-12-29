@@ -3,7 +3,7 @@
 // NODE has.
 //
 // ★★★ THE SPAN IS THE `=`, one character at `initializer.Pos() - 1`, which is
-// why the reporter is grammarErrorAtPos (§3.5cw) and not grammarErrorOnNode. The
+// why the reporter is grammarErrorAtPos and not grammarErrorOnNode. The
 // reference says so in its own comment at the line: *Error on equals token which
 // immediately precedes the initializer*. A port that reported on the node, or on
 // the initializer, would put the span three characters away and diagcheck would

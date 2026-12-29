@@ -44,7 +44,7 @@
 # to the whole small corpus.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice103.sh 2>&1 | tee /tmp/battery103.log
@@ -72,8 +72,8 @@ FIX=$PKG/tests/fixtures
 #
 # ★★★ THE SOURCE-UNION ARMS HAVE NO FIXTURE AND THAT IS A MEASUREMENT, NOT AN
 # OMISSION. A union reaches the SOURCE side only through a value whose type is one,
-# and under this port no identifier reference resolves at all (§3.11,
-# `resolve-name-not-found`) and `checkConditionalExpression` is a stop — so
+# and under this port no identifier reference resolves at all
+# (`resolve-name-not-found`) and `checkConditionalExpression` is a stop — so
 # `declare var u: number|string; var x: boolean = u` produces no comparison
 # whatever. Three shapes were tried and each stopped one chapter earlier. g11 and
 # g24 are the rows that say so with a number instead of a sentence.
@@ -235,7 +235,7 @@ mempin_of() {
 # pairing shifts by one — so `> "$2"` redirects the dumper's stdout INTO A CORPUS
 # FILE and half the tree is replaced by `cannot read …/rout/009997`. It is
 # invisible at stage 1, where no unit path has a space, which is why the pattern
-# survived several slices. See §3.5eu finding nine.
+# survived several slices.
 relgate() {
   local i=0 u
   rm -rf "$WORK/rout" "$WORK/rpairs"; mkdir -p "$WORK/rout"
@@ -262,7 +262,7 @@ relgate() {
 # differently moves TRUE against FALSE; a comparison that starts stopping moves
 # COULD-NOT-ANSWER; and a wrong arm number or a wrong flag word moves only the
 # CHECKSUM. ★★★The pair list is NUL-delimited and the concatenation goes through
-# `find | xargs cat` for §3.5eu finding nine's two reasons: one stage-2 unit's path
+# `find | xargs cat` for the two reasons: one stage-2 unit's path
 # contains a SPACE, which shifts an `xargs -n 2` pairing and redirects the dumper's
 # stdout into a CORPUS FILE, and `cat "$WORK"/kout/*` is *Argument list too long* at
 # 17 552 files — a gate that cannot RUN and a gate that cannot FAIL print the same
@@ -298,8 +298,8 @@ kindgate() {
 # arm from an arm with no input, which is the KINDPIN's argument arriving in a
 # second chapter.
 #
-# ★ NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu finding
-# nine's two reasons: one stage-2 unit's path contains a SPACE, which shifts an
+# ★ NUL-delimited and concatenated through `find | xargs cat`, for the
+#  two reasons: one stage-2 unit's path contains a SPACE, which shifts an
 # `xargs -n 2` pairing and redirects the dumper's stdout into a CORPUS FILE, and
 # `cat "$WORK"/fout/*` is *Argument list too long* at 17 552 files.
 forkgate() {
@@ -690,7 +690,7 @@ new = """                    let tl Checker.union_types_of(target)
 P['g11'] = ('''# The two SOURCE-union arms of unionOrIntersectionRelatedTo swapped — the
 # comparable relation gets eachType and the assignable one someType. PREDICTION:
 # UNGATED, and it is g07's measurement from inside the function rather than from
-# the fork. Transcribed for the slice that lands §3.11.''',
+# the fork. Transcribed for the slice that lands the globals table.''',
 '''old = """            if relation = RelationComparable
             {
                 set branch_out: 0

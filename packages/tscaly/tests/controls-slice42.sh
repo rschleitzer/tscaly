@@ -62,12 +62,12 @@
 #             diagnostic, a symbol in no table — which is why five rows go to it.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice42.sh 2>&1 | tee /tmp/battery42.log
 #
 # 1 baseline + 18 controls + 1 verifying run = 20 runs, about 11 minutes on an
-# idle box. ★If it takes hours, read §3.5ck before suspecting the battery.
+# idle box. ★If it takes hours, look at the machine before suspecting the battery.
 
 set -u
 cd "$(dirname "$0")/../../.."

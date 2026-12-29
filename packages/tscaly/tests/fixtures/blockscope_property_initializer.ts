@@ -19,7 +19,7 @@
 // here declares the property BELOW the use, so the position comparison is already
 // false and the exception decides nothing; `Early` declares it ABOVE, uninitialized
 // and without a `!`, which is the one shape in which the second conjunct is what
-// makes the read illegal. §3.5v's `uncovered`, answered with a fixture.
+// makes the read illegal. The `uncovered`, answered with a fixture.
 //
 // ★ The methods are the negatives: a use inside a method body is deferred, so
 // isUsedInFunctionOrInstanceProperty answers true for it and nothing is reported

@@ -30,7 +30,7 @@
 # routing the arm through bind_each_child swaps them.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice35.sh 2>&1 | tee /tmp/battery35.log
 #
@@ -366,7 +366,7 @@ SPEC
 
 # ★★★ The row for the defect this slice found. identifier_text_is had an
 # Identifier arm and no PrivateIdentifier one, though the two SHARE
-# IdentifierData — §3.5bb — so every private name compared as the empty string
+# IdentifierData — the rule — so every private name compared as the empty string
 # and checkPrivateIdentifier could never fire. It was found by the fixture
 # written to gate c27, on the run meant to confirm it.
 run "c29 a PrivateIdentifier's TEXT is readable at all" <<SPEC
@@ -383,7 +383,7 @@ SPEC
 # ── the six bindChildren arms ────────────────────────────────────────────────
 #
 # Five of them ARE bindEachChild once the flow is removed, so a control routing
-# one back into bind_each_child is UNGATED by construction (§3.5v's fourth row).
+# one back into bind_each_child is UNGATED by construction (the fourth row).
 # What each row measures instead is the unlock: the arm reports, exactly as it
 # did before this slice, and every unit containing that kind falls to unported —
 # which is also the number that says how much of c15..c28 depends on it.

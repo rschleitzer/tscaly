@@ -30,7 +30,7 @@
 # points diagcheck's BIN at it, leaves tests/out alone, restores the source and
 # PROVES the restore with `cmp`.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice49.sh 2>&1 | tee /tmp/battery49.log
@@ -150,7 +150,7 @@ s = open(p).read()
 # ★★ grammarErrorOnNode reports through GetErrorRangeForNode, which SKIPS LEADING
 # TRIVIA before the node's own pos — a node's pos is its FULL start, whitespace
 # included. `declare export var a` reports the `export` at 8, not at 7. This is
-# the class §3.5's binder note records one phase earlier, where leaving the skip
+# the class the binder note records one phase earlier, where leaving the skip
 # out was worth 31 units of stage 2 in four apparent signatures and one cause.
 old = """        if b.error_range_for_node(n, &start, &stop) = false
         {

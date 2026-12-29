@@ -17,7 +17,7 @@
 // port does not have — `flow-graph 264` at 4 641 units and `flow-graph 79` at
 // 1 542 head the stage-2 work list, with `check-property-access-expression`'s
 // 3 504 waiting behind them — and the reason it was never opened is that a slice
-// building it could not have been measured by anything. §3.5be forbids machinery
+// building it could not have been measured by anything. The rule forbids machinery
 // no instrument can reach, so the missing instrument was the blocker and not the
 // size.
 //

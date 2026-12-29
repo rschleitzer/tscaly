@@ -13,7 +13,7 @@
 # ★★★ FIVE OF THE SEVEN ARE RED, ONE FALLS TO UNPORTED, AND ONE IS
 # INDISTINGUISHABLE BY CONSTRUCTION. The indistinguishable one is the useful row,
 # because the code carries the same argument at the place a reader would otherwise
-# "fix" it (§3.5v) — and c6/c7 are here for the opposite reason: they measure a
+# "fix" it — and c6/c7 are here for the opposite reason: they measure a
 # READING rather than this slice's code, since two parser comments called the
 # reference's invalid-escape re-scan unreachable on a mechanism slice 13c retired.
 # A note claiming unreachability is a control waiting to be written.
@@ -23,7 +23,7 @@
 # must not change without an argument is a row's VERDICT.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice25.sh 2>&1 | tee /tmp/battery25.log
 #

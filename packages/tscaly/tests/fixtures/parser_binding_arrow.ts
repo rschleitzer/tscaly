@@ -1,4 +1,4 @@
-// The tristate that §3.5j records: `({ x })` and `([ x ])` are UNKNOWN, so the
+// The tristate that the rule records: `({ x })` and `([ x ])` are UNKNOWN, so the
 // speculative parse runs and walks into a binding pattern. That entry says
 // `({ x: 1 })` reports unported "even though the parenthesized object literal
 // it turns out to be parses perfectly here" — this is the slice that closes it,

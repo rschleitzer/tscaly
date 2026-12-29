@@ -18,7 +18,7 @@
 # operator asks. h24 and h26 corrupt a member with no reader and are UNGATED BY
 # CONSTRUCTION; h25 corrupts the one that has three readers and is red on two
 # instruments. **The pair is the measurement of how much of this table the corpus
-# can see, and it is the honest answer to §3.5be.**
+# can see, and it is the honest answer to the rule.**
 #
 # ★★★ WHAT THE RUN SAID, AND FOUR PREDICTIONS WERE WRONG. h04 and h05 (the
 # string-literal and number-literal value tests forced TRUE) were predicted UNGATED
@@ -44,7 +44,7 @@
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice90.sh 2>&1 | tee /tmp/battery90.log
@@ -392,7 +392,7 @@ new = """        if true
 P['h11'] = ('''# The RIGHT operand's BooleanLike test dropped from the arithmetic arm.
 # PREDICTION: UNGATED. Every boolean-operand pair in this corpus has BOTH sides
 # boolean; the conjunct is transcribed because the reference has it, and the row
-# says the corpus cannot tell the two readings apart (§3.5v's *indistinguishable*).''',
+# says the corpus cannot tell the two readings apart (the rule's *indistinguishable*).''',
 '''old = """                        if (rtb.flags & TypeFlagsBooleanLike) <> 0
                         {
                             let suggested Checker.get_suggested_boolean_operator(op_kind)"""
@@ -454,7 +454,7 @@ new = """            var reported false
 
 P['h16'] = ('''# The reporter flag forced FALSE — the CALL site takes the object reporter.
 # PREDICTION: diagcheck RED *by INVENTION* — `null()` answers TS18050 where the
-# reference has TS2721. h15's complement, and together they are why §3.5e's flag is
+# reference has TS2721. h15's complement, and together they are why the flag is
 # a flag here rather than a comment.''',
 '''old = """            var reported false
             if report_cannot_invoke"""
@@ -479,7 +479,7 @@ P['h19'] = ('''# TypeFactsAndFactsMask corrupted to TypeFactsAll — one of the 
 # transcription needed the `xor` form. PREDICTION: UNGATED BY CONSTRUCTION: its
 # only reader upstream is getIntersectionTypeFacts, which is a row here. It is in
 # the battery so that the claim *this member has no reader* is a measurement rather
-# than a reading of the code (§3.5be).''',
+# than a reading of the code.''',
 '''old = """define TypeFactsAndFactsMask: int TypeFactsAll xor TypeFactsTypeofEQFunction xor TypeFactsTypeofNEObject"""
 new = """define TypeFactsAndFactsMask: int TypeFactsAll"""''')
 

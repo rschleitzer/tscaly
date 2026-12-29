@@ -19,7 +19,7 @@
 # cannot see a diagnostic we FAIL to report. Fourteen of the seventeen rows below
 # therefore break their claim in the direction that INVENTS a line, moves a span or
 # changes a code. The three that cannot (f15, f16, f17) are COVERAGE or TAG claims
-# and are read off the numbers they name instead (§3.5v's fourth kind).
+# and are read off the numbers they name instead (the fourth kind).
 #
 # ★★ THREE MECHANISMS OF THIS SLICE HAVE NO GATE AT ALL, and saying so is cheaper
 # than a row that proves nothing. `get_function_flags` is read at exactly two
@@ -53,7 +53,7 @@
 # its text comparison live in the reference's binder.go, and this port keeps them
 # there because the source TEXT is the binder's.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice52.sh 2>&1 | tee /tmp/battery52.log

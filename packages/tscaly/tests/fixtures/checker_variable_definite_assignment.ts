@@ -2,7 +2,7 @@
 // its three codes plus the shape that is legal.
 //
 // ★★★ THE THREE-WAY MESSAGE CHOICE COLLAPSES TO THREE CODES AND NO ARGUMENT, so
-// the dump tells them apart on the code alone (§3.5ct). Which one fires is
+// the dump tells them apart on the code alone. Which one fires is
 // decided in the reference's order: an initializer first, then a missing type
 // annotation, then the catch-all — and the first line here is the NEGATIVE half
 // of the whole term, the one spelling where a `!` is permitted (a variable

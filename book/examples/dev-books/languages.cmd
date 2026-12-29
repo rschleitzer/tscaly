@@ -1,1 +1,1 @@
-python3 ../../tools/languages.py
+python3 ../../tools/languages.py fr

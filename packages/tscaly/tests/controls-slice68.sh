@@ -37,7 +37,7 @@
 #
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s
 #   packages/tscaly/tests/controls-slice68.sh 2>&1 | tee /tmp/battery68.log
@@ -357,7 +357,7 @@ PY
 cat > "$PATCHDIR/g10.py" <<'PY'
 import sys
 p = sys.argv[1]; s = open(p).read()
-# ★★★ THE NEXT-SIBLING WALK MADE TO ANSWER THE FIRST CHILD. §3.9d's index pair is
+# ★★★ THE NEXT-SIBLING WALK MADE TO ANSWER THE FIRST CHILD. The index pair is
 # what the reference's ForEachChild visitor became, and the `seen` flag is the
 # whole of the translation; without it the reporter compares this declaration with
 # the container's first child instead of with the one after it.

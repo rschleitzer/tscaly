@@ -20,7 +20,7 @@
 # *unreachable*, for the reason stated in its table: the callee of an IIFE is a
 # function expression or an arrow, and both of those `bind` arms were unported,
 # so the unit reported either way and the two orders produced the same dump. They
-# are c15/c16/c17 here and all three are RED. §3.5cc's rule — the slice that
+# are c15/c16/c17 here and all three are RED. The rule — the slice that
 # lifts a condition owns every claim resting on it — read from the other end: the
 # slice that lifts it must also COLLECT.
 #
@@ -32,7 +32,7 @@
 # the argument list, and the two TS1100s in the B section are the witness.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice34.sh 2>&1 | tee /tmp/battery34.log
 #

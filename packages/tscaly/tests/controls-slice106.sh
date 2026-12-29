@@ -21,7 +21,7 @@
 # over a symbol's declarations, and its first draft came back UNGATED — not for
 # want of an input but because the corpus's only merged type parameter carries its
 # modifiers on declaration ZERO and carries `in out`, which is invariance and has
-# no arm. §3.5v calls that `uncovered` and its answer is to write the fixture:
+# no arm. The rule calls that `uncovered` and its answer is to write the fixture:
 # `variance_merged.ts`, where the modifier is on the SECOND declaration.
 #
 # ★★★ THE MARKER ARM IS A WALL AND THE BATTERY HAS TO SAY SO WITH A NUMBER. Its
@@ -34,7 +34,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice106.sh 2>&1 | tee /tmp/battery106.log
@@ -221,7 +221,7 @@ mempin_of() {
 # pairing shifts by one — so `> "$2"` redirects the dumper's stdout INTO A CORPUS
 # FILE and half the tree is replaced by `cannot read …/rout/009997`. It is
 # invisible at stage 1, where no unit path has a space, which is why the pattern
-# survived several slices. See §3.5eu finding nine.
+# survived several slices.
 relgate() {
   local i=0 u
   rm -rf "$WORK/rout" "$WORK/rpairs"; mkdir -p "$WORK/rout"
@@ -248,7 +248,7 @@ relgate() {
 # differently moves TRUE against FALSE; a comparison that starts stopping moves
 # COULD-NOT-ANSWER; and a wrong arm number or a wrong flag word moves only the
 # CHECKSUM. ★★★The pair list is NUL-delimited and the concatenation goes through
-# `find | xargs cat` for §3.5eu finding nine's two reasons: one stage-2 unit's path
+# `find | xargs cat` for the two reasons: one stage-2 unit's path
 # contains a SPACE, which shifts an `xargs -n 2` pairing and redirects the dumper's
 # stdout into a CORPUS FILE, and `cat "$WORK"/kout/*` is *Argument list too long* at
 # 17 552 files — a gate that cannot RUN and a gate that cannot FAIL print the same
@@ -284,8 +284,8 @@ kindgate() {
 # arm from an arm with no input, which is the KINDPIN's argument arriving in a
 # second chapter.
 #
-# ★ NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu finding
-# nine's two reasons: one stage-2 unit's path contains a SPACE, which shifts an
+# ★ NUL-delimited and concatenated through `find | xargs cat`, for the
+#  two reasons: one stage-2 unit's path contains a SPACE, which shifts an
 # `xargs -n 2` pairing and redirects the dumper's stdout into a CORPUS FILE, and
 # `cat "$WORK"/fout/*` is *Argument list too long* at 17 552 files.
 forkgate() {
@@ -591,7 +591,7 @@ P['g03'] = ('''# The modifier FOLD replaced by declaration ZERO. PREDICTION: the
 # `checker_type_parameter_duplicate.ts` really does carry a symbol with two
 # declarations (the symbol dump reads two `d 1 169` lines), and it gates nothing
 # twice over: its modifiers sit on declaration ZERO, and `in out` is invariance,
-# whose arm is a return. ★★§3.5v's first row is `uncovered` and its answer is *write
+# whose arm is a return. ★★The first row is `uncovered` and its answer is *write
 # the fixture*, not *file it under one of the four* — `type L<M, in M> = M` is
 # that fixture, and it also shows the fold reaching BOTH declarations: the
 # parameter written WITHOUT a modifier reports too, because the symbol is one.''',
@@ -744,7 +744,7 @@ P['g15'] = ('''# THE WALL'S REPORT dropped — the marker arm returns silently. 
 # UNGATED ON DIAGCHECK, because the arm produces no diagnostic either way, and RED
 # on the stop log with a NUMBER: the count it removes is exactly how many marker
 # comparisons this corpus asks for. ★★A wall that reports nothing is a port
-# claiming to answer, which is §3.5ao's shape and the reason the row is here at
+# claiming to answer, which is the same shape and the reason the row is here at
 # all rather than the reason it is expected to be loud.''',
 """old = '''        this.record_unported("create-marker-type", modifiers)'''
 new = '''        if false

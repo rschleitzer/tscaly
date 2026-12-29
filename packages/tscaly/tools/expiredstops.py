@@ -3,7 +3,7 @@
 #
 # expiredstops.py — WHICH `record_unported` NOTES NAME A CALLEE THAT IS ALREADY HERE.
 #
-# ★★★ WHY IT EXISTS. §3.5eo: a stop's note is an ARGUMENT, its premises are facts
+# ★★★ WHY IT EXISTS. A stop's note is an ARGUMENT, its premises are facts
 # about ANOTHER part of the file, and nothing in this apparatus re-checks a premise —
 # `frontier.sh` ranks the row, `stops.sh` counts arrivals, `coverage.sh` measures the
 # reference, and none of them READS the note. Five slices in a row found that the

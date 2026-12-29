@@ -308,7 +308,8 @@ def shared(options):
 
 def keys(options):
     for o in options:
-        if not o["keys"] or o["kind"] not in (5, 7):
+        # (a list whose elements are strings has no keys: its help says "string")
+        if not o["keys"] or o["kind"] not in (5, 7) or (o["kind"] == 5 and o["element"] != 7):
             continue
         found = re.findall(r"[A-Za-z0-9.-]+", o["keys"])
         print("      <varlistentry>")

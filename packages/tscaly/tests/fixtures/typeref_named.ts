@@ -1,6 +1,6 @@
 // Slice 95, and the fixture the chapter opens on: a type reference whose name
 // resolves LOCALLY, which is the only half of getTypeFromTypeReference this port
-// can reach without the globals table (§3.11). Every name below is declared in a
+// can reach without the globals table. Every name below is declared in a
 // namespace, because a SCRIPT file's top-level names are merged into globals
 // upstream and `is_global_source_file` is exactly why resolve_name skips them —
 // so `interface Foo {}` at file scope would MISS here and measure the table's

@@ -35,7 +35,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice99.sh 2>&1 | tee /tmp/battery99.log
@@ -176,7 +176,7 @@ mempin_of() {
 # WHITESPACE, the stage-2 corpus holds one unit whose name contains a space, and
 # from it onward the `-n 2` pairing shifts by one — which redirects the dumper's
 # stdout INTO A CORPUS FILE. Invisible at stage 1, where no unit path has a space.
-# See §3.5eu finding nine.
+#
 objgate() {
   local i=0 u
   rm -rf "$WORK/oout" "$WORK/opairs"; mkdir -p "$WORK/oout"

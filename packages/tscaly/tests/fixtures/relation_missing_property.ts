@@ -3,7 +3,7 @@
 //
 // ★★★ IT USED TO STOP AT `global-object-property-augment` — a property lookup
 // that MISSES falls through to `getPropertyOfObjectType(globalObjectType, name)`,
-// which is §3.11's augment — and slice 127 landed that augment. So the comparison
+// which is the globals table's augment — and slice 127 landed that augment. So the comparison
 // now FAILS rather than stopping, and what the unit pins is the code:
 // reportUnmatchedProperty puts TS2741 (*property 'b' is missing in type … but
 // required in type …*) into the chain and reportRelationError SUPPRESSES its own

@@ -1,4 +1,4 @@
-// A missing `{` is a BRANCH, not an expectation — §3.5bi. When parseExpected
+// A missing `{` is a BRANCH, not an expectation. When parseExpected
 // fails, the reference hands the node the MISSING-list sentinel and does NOT
 // enter the member list, so the declaration ENDS at the header and the text
 // after it re-parses as statements. Entering the list anyway consumes the

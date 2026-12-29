@@ -53,7 +53,7 @@
 # diagcheck's BIN at it, leaves tests/out alone, restores the source and PROVES the
 # restore with `cmp`.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice53.sh 2>&1 | tee /tmp/battery53.log

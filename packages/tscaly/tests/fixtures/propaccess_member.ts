@@ -1,7 +1,7 @@
 // Slice 96, and the fixture the chapter opens on: a property access whose
 // RECEIVER resolves locally. The file is a MODULE (`export {}`), because a
 // script's top-level names are merged into globals upstream and this port has no
-// globals table (§3.11) — so `declare const p: Point` at script scope would miss
+// globals table — so `declare const p: Point` at script scope would miss
 // on the RECEIVER and measure the table's absence instead of this chapter.
 //
 // What the PROPPIN reads off it: which member the lookup found (the symbol-flags

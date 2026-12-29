@@ -17,14 +17,14 @@
 # (the meaning mask), block 2 of onSuccessfullyResolvedSymbol is decidable with no
 # INPUT (its symbol lives in the globals table), and checkIdentifier's first line
 # redirects a node kind that never arrives. Each of those has a row, each row is
-# predicted UNGATED, and the prediction is the measurement — §3.5be's answer to a
+# predicted UNGATED, and the prediction is the measurement — the answer to a
 # chapter ported past what the corpus can see.
 #
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule. The
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice91.sh 2>&1 | tee /tmp/battery91.log
@@ -445,7 +445,7 @@ new = """                                    if false
 P['h16'] = ('''# Block 2 removed outright. PREDICTION: UNGATED, NOTHING MOVING — and that is the
 # measurement the umd_global fixture exists for. The block is decidable here; what
 # it lacks is a SYMBOL, because `export as namespace Lib` declares into
-# GlobalExports and the walk reaches that only through the globals table (§3.11).
+# GlobalExports and the walk reaches that only through the globals table.
 # h15 and h16 are the pair: live code, no input.''',
 '''old = """                        let merged this.get_merged_symbol(result)
                         if merged <> null"""
@@ -454,7 +454,7 @@ new = """                        let merged this.get_merged_symbol(result)
 
 P['h17'] = ('''# Block 3's withinDeferredContext forced TRUE. PREDICTION: DIAGPIN RED on
 # parameter_self_reference — both TS2372 and TS2373 lost. The row that says the
-# loop output §3.5ao deferred is load-bearing and not bookkeeping.''',
+# loop output the rule deferred is load-bearing and not bookkeeping.''',
 '''old = """            if within_deferred_context = false
             {
                 if value_meaning
@@ -467,7 +467,7 @@ new = """            if false
                     let ad associated_declaration as ref[AstNode]"""''')
 
 P['h18'] = ('''# The resolver's KindParameter arm never records the associated declaration —
-# §3.5ao's omission put back for one run. PREDICTION: DIAGPIN RED on
+# the omission put back for one run. PREDICTION: DIAGPIN RED on
 # parameter_self_reference, and only there: both of the fixture's lines go through
 # that arm, so BOTH codes go.''',
 '''old = """                    if carries

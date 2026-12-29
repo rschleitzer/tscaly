@@ -2,7 +2,7 @@
 // symbol — and the route to it is the TYPE ALIAS, which is this slice's other half.
 //
 // ★★★ THE CONTAINER HAD TO BE A TYPE LITERAL AND NOT AN INTERFACE, and the first
-// draft of this fixture used an interface and reported nothing. §3.5's slice-62
+// draft of this fixture used an interface and reported nothing. The slice-62
 // note says why: `checkSourceElements(node.Members())` is the LAST statement of
 // checkInterfaceDeclaration, behind getDeclaredTypeOfSymbol — so an interface body
 // is still unreachable, while a type literal is walked by

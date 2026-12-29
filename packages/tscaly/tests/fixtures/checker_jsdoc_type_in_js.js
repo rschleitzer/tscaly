@@ -8,7 +8,7 @@
 // reports `check-jsdoc-comments` and returns before the switch. Lift THAT gate and
 // the row still moves nothing, and the second reason is this one: no unit of the
 // corpus puts a `*` or a JSDoc type literal in a type slot our walk reaches. That
-// is §3.5v's first row, *uncovered*, and its answer is a fixture rather than an
+// is the first row, *uncovered*, and its answer is a fixture rather than an
 // argument.
 //
 // ★★ THE REFERENCE REPORTS NOTHING HERE AND NEITHER DO WE — that is the whole

@@ -7,7 +7,7 @@
 # CLASS it sits in, `GetSymbolNameForPrivateIdentifier(containingClass.Symbol(),
 # name.Text())`, i.e. the 0xFE prefix, a `#`, the containing class symbol's
 # lazily drawn id, an `@` and the text. It is the head slices 31–40 deferred,
-# because the id is the mechanism §3.10 diverges from.
+# because the id is the mechanism the rule diverges from.
 #
 # ★★★ FOUR GROUPS, AND THE SECOND ONE IS WHY THE BATTERY EXISTS.
 #
@@ -16,7 +16,7 @@
 #   c2..c5    the DRAW, which is the decision this slice had to make and the only
 #             part of it that no amount of reading the reference settles. Four
 #             rows for four ways to be wrong about WHEN a symbol takes a number:
-#             at creation (the shape §3.10 argues for node ids), per request
+#             at creation (the shape the rule argues for node ids), per request
 #             rather than once, from a counter that starts at the wrong place, and
 #             not read at all. ★Each produces well-formed names throughout — the
 #             numbers are the only place the difference is visible, which is
@@ -50,12 +50,12 @@
 # wider than its title is a wrong number wearing a right one's clothes.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice41.sh 2>&1 | tee /tmp/battery41.log
 #
 # 1 baseline + 18 controls + 1 verifying run = 20 runs, about 11 minutes on an
-# idle box. ★If it takes hours, read §3.5ck before suspecting the battery: a
+# idle box. ★If it takes hours, look at the machine before suspecting the battery: a
 # stage-2 artifact tree created and deleted under packages/ leaves this machine's
 # own indexer busy for a long time afterwards. A control's VERDICT is a count and
 # survives that; its timing does not.

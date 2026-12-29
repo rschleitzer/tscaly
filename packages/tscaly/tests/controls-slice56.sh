@@ -29,7 +29,7 @@
 # directory, points the instruments at it, leaves tests/out alone, restores the
 # source and PROVES the restore with `cmp`.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice56.sh 2>&1 | tee /tmp/battery56.log
@@ -231,7 +231,7 @@ p = sys.argv[1]
 s = open(p).read()
 # ★ A CODE-ONLY row, same span and same order — the cheapest demonstration that
 # the dump compares the code, and the reason the four reports of this function may
-# be transcribed without their message arguments (§3.5ct).
+# be transcribed without their message arguments.
 old = """                return this.grammar_error_on_node(node, DiagA_rest_element_must_be_last_in_a_destructuring_pattern)
 """
 new = """                return this.grammar_error_on_node(node, DiagA_rest_element_cannot_have_a_property_name)
@@ -252,7 +252,7 @@ s = open(p).read()
 # it turns the block into a chain and drops the property-name report on
 # `var { ...a: b, } = o;` — the one line in the corpus that collects two
 # diagnostics from ONE binding element. diagcheck cannot see a missing line
-# (§3.5cz's f13), so the number is the whole gate: 133 -> 132.
+# (the f13), so the number is the whole gate: 133 -> 132.
 old = """            this.check_grammar_for_disallowed_trailing_comma(elements, DiagA_rest_parameter_or_binding_pattern_may_not_have_a_trailing_comma)
 """
 new = """            if this.check_grammar_for_disallowed_trailing_comma(elements, DiagA_rest_parameter_or_binding_pattern_may_not_have_a_trailing_comma)
@@ -311,7 +311,7 @@ cat > "$WORK/g7.py" <<'PY'
 import sys
 p = sys.argv[1]
 s = open(p).read()
-# ★★ The third reporter exists because this span belongs to no node (§3.5cw).
+# ★★ The third reporter exists because this span belongs to no node.
 # Routing the report through grammarErrorOnNode puts it on the element's name
 # instead, which is what a port that had only two reporters would have to write —
 # so the row measures the reporter and not the arithmetic.
@@ -335,7 +335,7 @@ s = open(p).read()
 # the two blocks must be kept apart; they need not be, because every path out of
 # the first that skips the second is a `return`, so the initializer test is
 # reached in exactly the same states either way. The row exists to hold that
-# proof to a number — §3.5cz's merge lesson makes the opposite reflex cheap, and
+# proof to a number — the merge lesson makes the opposite reflex cheap, and
 # an argument without a measurement is how the wrong one survives.
 old = """            if AstNode.property_name_of(node) <> null
                 return this.grammar_error_on_node(AstNode.name_of(node), DiagA_rest_element_cannot_have_a_property_name)
@@ -494,12 +494,12 @@ import sys
 p = sys.argv[1]
 s = open(p).read()
 # ★★ EXPECTED UNGATED ON BOTH WITH EVERY NUMBER UNMOVED, and the number is ZERO
-# by the same argument §3.5cz's f14 makes: the reader runs last and the only route
+# by the same argument the f14 makes: the reader runs last and the only route
 # to its list is a parameter, whose function reports first. Removing the report
 # therefore moves nothing — which is the claim. ★t3 was written to be the row that
 # makes it visible for once and does NOT reach it either (see there): no shape
 # this battery could build gets past the CONTAINER's own hole, so the report is
-# emitted for §3.5cz's f14 reason alone — not emitting it would claim the drain is
+# emitted for the f14 reason alone — not emitting it would claim the drain is
 # ported.
 old = """        if renamed_binding_elements_in_types.get_length() = 0
             return
@@ -522,7 +522,7 @@ s = open(p).read()
 # ★★ THE COVERAGE CLAIM FROM THE OTHER SIDE, and it must print slice 55's
 # baseline to the digit: with KindBindingElement off the ported list the arm is
 # never entered, every binding element reports `check 209` again, and diagcheck
-# returns to what §3.5cz measured. Both instruments see it — the diagnostics fall
+# returns to what the rule measured. Both instruments see it — the diagnostics fall
 # and all seven pinned tags move — which is what a whole slice being absent looks
 # like.
 old = """        if k = KindBindingElement

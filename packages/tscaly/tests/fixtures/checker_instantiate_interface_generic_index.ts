@@ -3,7 +3,7 @@
 // interface is given a thisType too, so allTypeParameters is [T, thisType] against
 // the padded [T, I] and it resolves through resolveTypeReferenceMembers exactly as
 // a class does. The parameter is unused on purpose — a `T` in member position is a
-// TypeReference node and stops in §3.11's globals table before the members are
+// TypeReference node and stops in the globals table before the members are
 // asked for at all.
 interface I<T> {
     [k: string]: string;

@@ -4,7 +4,7 @@
 // this file is deliberately NOT a module — the one fixture of this slice that must
 // not carry `export {}`.
 //
-// ★ Slice 97 wrote here that *this port mints no globalThis symbol (§3.11)*, and
+// ★ Slice 97 wrote here that *this port mints no globalThis symbol*, and
 // slice 104 mints it: the arm ANSWERS now, out of the resolvedType initialize_checker
 // assigns eagerly. What is left of the wall is the PRINTER — an anonymous object
 // type with a module symbol is `typeof globalThis` upstream and `type-to-string`

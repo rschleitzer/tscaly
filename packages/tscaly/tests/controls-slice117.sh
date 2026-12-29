@@ -78,7 +78,7 @@
 # carry identically.
 #
 # ★★ WHAT HAS NO ROW, one sentence each. Eleven of the stops this slice wrote have
-# NO INPUT in either corpus and `stops.sh` says so in advance (§3.5v's rule that a
+# NO INPUT in either corpus and `stops.sh` says so in advance (the rule that a
 # row for an arm nothing reaches is not a measurement): every arm of
 # get_property_type_for_index_type guarded by `access_expression <> null` — this
 # slice's caller passes a property NAME, so an ElementAccessExpression never arrives

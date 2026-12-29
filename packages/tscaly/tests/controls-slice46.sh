@@ -35,7 +35,7 @@
 # fixtures crashes nothing.
 #
 # Usage (c1 patches the source tree through ctl.sh; c2-c6 patch the ORACLE or the
-# accepted list and rebuild, so nothing may edit the tree while this runs — §3.5y):
+# accepted list and rebuild, so nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/controls-slice46.sh 2>&1 | tee /tmp/battery46.log
 #
@@ -171,7 +171,7 @@ open(p, "w").write(s.replace(old, new))
 PY
 
 # A span one byte past the end is the smallest wrong answer that still looks like
-# a right one — §3.5bw's class — and the file's own size is the only thing that
+# a right one — the same class — and the file's own size is the only thing that
 # can refuse it.
 oracle_control "c3 a T span reaches one byte past the end of the file" /tmp/ctl46-c3.py
 

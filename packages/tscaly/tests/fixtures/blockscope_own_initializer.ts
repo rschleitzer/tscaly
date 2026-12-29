@@ -22,7 +22,7 @@
 // ★ `e` carries its type and its callee's return type on purpose. Inferring either
 // reaches getReturnTypeFromBody, which this port stops in, and the stop would take
 // the rest of the unit's diagnostics with it — the line would then be a fixture
-// that gates nothing (§3.5ap).
+// that gates nothing.
 
 declare const n: number;
 

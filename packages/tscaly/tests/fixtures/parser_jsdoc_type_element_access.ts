@@ -1,7 +1,7 @@
 // AstNode.expression_of answered null for an ElementAccessExpression, because
 // the accessor was narrowed to the eight kinds its callers were thought to
 // reach — and the reference PANICS where it answers null, so a missing arm is a
-// silently wrong ANSWER rather than a crash. §3.5bk.
+// silently wrong ANSWER rather than a crash.
 //
 // Both readers of it here ask about exactly that kind:
 // is_assignment_declaration (this[...] = ...) and

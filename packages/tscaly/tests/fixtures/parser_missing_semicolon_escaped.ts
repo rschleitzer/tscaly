@@ -7,7 +7,7 @@
 // Unexpected_keyword_or_identifier (1434). A wrong CODE, not a missing message
 // argument.
 //
-// ★ The trailing `x` is what makes the line REACH the site (§3.5aa), and its
+// ★ The trailing `x` is what makes the line REACH the site, and its
 // absence is what a control caught: the error is reported about the statement
 // a missing semicolon FOLLOWS, so a name written last is never the node the
 // routine is handed. Without it the fixture matched and gated nothing.

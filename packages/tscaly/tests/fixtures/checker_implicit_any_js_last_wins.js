@@ -3,7 +3,7 @@
 // either nocheck or check in a file is the winner"*, and the port's own note used
 // to claim nothing here reads that.
 //
-// ★★★ It was read the other way FIRST, and the mistake is §3.5's struct-embedding
+// ★★★ It was read the other way FIRST, and the mistake is the struct-embedding
 // entry from the wrong side: the single-line pragma arm builds `ast.Pragma{Comment
 // Range: commentRange, Name: pragmaName}` with no TextRange, so `pragma.TextRange.
 // Pos()` looks like a zero value and the test looks like it can never fire. It

@@ -1,5 +1,5 @@
 // A STRING literal always scans with ReportErrors set, where a template scans
-// with it CLEAR — the asymmetry §3.5z is about, seen from the string side.
+// with it CLEAR — the asymmetry the rule is about, seen from the string side.
 // scanString passes the flag unconditionally, so an invalid escape here is a
 // diagnostic at scan time; the same escape in `` `\u` `` says nothing until an
 // untagged re-scan asks for it.

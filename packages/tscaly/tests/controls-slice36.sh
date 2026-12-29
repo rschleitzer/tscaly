@@ -50,7 +50,7 @@
 # only a reorder can produce.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice36.sh 2>&1 | tee /tmp/battery36.log
 #

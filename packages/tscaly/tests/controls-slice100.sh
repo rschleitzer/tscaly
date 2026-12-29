@@ -58,7 +58,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice100.sh 2>&1 | tee /tmp/battery100.log
@@ -213,7 +213,7 @@ mempin_of() {
 # WHITESPACE, the stage-2 corpus holds one unit whose name contains a space, and
 # from it onward the `-n 2` pairing shifts by one — which redirects the dumper's
 # stdout INTO A CORPUS FILE. Invisible at stage 1, where no unit path has a space.
-# See §3.5eu finding nine.
+#
 fngate() {
   local i=0 u
   rm -rf "$WORK/fout" "$WORK/fpairs"; mkdir -p "$WORK/fout"
@@ -741,7 +741,7 @@ new = """                if fn_pin_arm < 0
 
 P['g25'] = ('''# assignParameterType's ADD-OPTIONALITY term forced to false, so an optional
 # parameter's type never gains `undefined`. PREDICTION: UNGATED, AND THE REASON IS
-# A HOLE IN THE INSTRUMENTS RATHER THAN IN THE CORPUS — which is the one §3.5v
+# A HOLE IN THE INSTRUMENTS RATHER THAN IN THE CORPUS — which is the one the rule
 # verdict that names a successor. **A parameter's RESOLVED TYPE has no artifact in
 # this port**: the FNPIN prints the function's type identity, slice 86's `G` line
 # prints a signature's type-parameter, parameter and minimum-argument COUNTS, and
@@ -779,7 +779,7 @@ new = """        if pos <= param_count
 P['g28'] = ('''# getTypeOfParameter's optionality disjunct halved — the INITIALIZER term dropped,
 # which is the term this slice got wrong on its first draft and then inverted.
 # PREDICTION: UNGATED, for g25's reason and no other — a parameter's resolved type
-# has no artifact here. The row is kept anyway, and it is kept for §3.5cz's f14
+# has no artifact here. The row is kept anyway, and it is kept for the f14
 # reason: it is the only written record that these two readers ask DIFFERENT
 # questions of the same helper. Here an initializer MAKES a parameter optional
 # (`f(x = 1)` accepts a call with no argument); in assignParameterType it is the

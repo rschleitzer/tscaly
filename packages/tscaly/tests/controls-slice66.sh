@@ -14,7 +14,7 @@
 # in the T section, and no arm this slice reaches reports a diagnostic. So a row
 # that changes what the type CONTAINS moves nothing, and a row that changes who
 # REPORTS moves the pin. Every ungated row below names the reader that would make
-# its difference observable — which is §3.5ao's rule applied to a whole slice
+# its difference observable — which is the rule applied to a whole slice
 # instead of to one field.
 #
 # ★★★ THE ONE ROW THAT REPRODUCES A DEFECT THE SLICE ACTUALLY HAD is g14, and it
@@ -34,7 +34,7 @@
 # and the plain one answer the SAME tag on purpose: the difference between them is
 # a `this` type nothing can print, and the row that would gate it says so.
 #
-# ★★★ CORRECTED BY SLICE 67 (§3.5dm): that sentence was right about the tags and
+# ★★★ CORRECTED BY SLICE 67: that sentence was right about the tags and
 # wrong about the cause. NodeFlagsContainsThis had NO WRITER anywhere in this port
 # — the binder listed b.seenThisKeyword among its flow-only omissions — so the
 # `this` fixture was not "a difference that cannot be printed", it was no
@@ -45,7 +45,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule. Measured
 # here: 18 rows in ~2 min at stage 1.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~30 s
 #   packages/tscaly/tests/controls-slice66.sh 2>&1 | tee /tmp/battery66.log
@@ -511,7 +511,7 @@ p = sys.argv[1]; s = open(p).read()
 # ★★★ THE ASK REMOVED from the type-parameter arm — the ported function then has no
 # reachable caller at all, because its other one (appendTypeParameters) is a loop
 # that cannot run while every generic declaration stops here. PREDICTION: ungated,
-# and that IS the row: §3.5be's rule says a port nothing calls is a claim about the
+# and that IS the row: the rule says a port nothing calls is a claim about the
 # future, and this measures how little stands between the two.
 old = """        let tp_symbol this.symbol_of_declaration(node)
         if tp_symbol <> null

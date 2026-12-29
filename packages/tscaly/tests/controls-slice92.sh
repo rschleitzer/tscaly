@@ -25,7 +25,7 @@
 # the list either yardstick compares. Counted off the reference's own dumps over
 # stage 1: **0 × TS7027, 0 × TS7028, 2 × TS2378**. So the reachability half of this
 # slice is graded by the flow dump's `r` section and by TWO diagnostics, and
-# §3.5be's rule is why checkSourceElementUnreachable is NOT ported — its every
+# the rule is why checkSourceElementUnreachable is NOT ported — its every
 # output would be invisible to every instrument in this directory.
 #
 # ── the four instruments ────────────────────────────────────────────────────
@@ -44,7 +44,7 @@
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, leaves tests/out
 #   packages/tscaly/tests/controls-slice92.sh 2>&1 | tee /tmp/battery92.log

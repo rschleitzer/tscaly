@@ -23,11 +23,11 @@
 # the port answers `C 929 934 2716` where the reference answers nothing.
 #
 # ★★★ SIX ROWS MOVE SOMETHING AND TWELVE COME BACK SILENT, AND THE SILENT ONES ARE
-# THE MEASUREMENT RATHER THAN THE SHORTFALL (§3.5v). Four break a real decision whose
+# THE MEASUREMENT RATHER THAN THE SHORTFALL. Four break a real decision whose
 # only observer would be type IDENTITY or a FRAME COUNT — g09 (an object type treated
 # as unconstrained), g10 (the memo), g12 (the `this` type's early return), g13 (the
 # `any` rewrite) — and each carries at its patch the reader that would make it
-# observable (§3.5ao). Two are guards that provably cannot change an answer here
+# observable. Two are guards that provably cannot change an answer here
 # (g02, g16), one is a corpus gap (g14) and one prices a report at ZERO (g11).
 #
 # ★★★ THREE PREDICTIONS WERE WRONG — g07, g17 AND g18 — AND THEY CARRY THE BATTERY'S
@@ -50,7 +50,7 @@
 # verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y, which slice 81 relearned by running a stage-2 pass beside a
+# tests/out, which slice 81 relearned by running a stage-2 pass beside a
 # stage-1 one and losing both):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s

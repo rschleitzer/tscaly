@@ -15,10 +15,10 @@
 # could produce an alias yet. This slice is the producer, so that row becomes a
 # real gate — and c5 is it, re-broken in the same place. A claim parked as
 # unreachable is a claim nobody has checked; the slice that lifts the condition
-# owns the check (§3.5bx said so about is_in_top_level_context one slice ago, and
+# owns the check (the rule said so about is_in_top_level_context one slice ago, and
 # it is the same rule).
 #
-# ★★ TWO ROWS COME BACK UNGATED and each says which of §3.5v's four reasons it is.
+# ★★ TWO ROWS COME BACK UNGATED and each says which of the four reasons it is.
 # c23 is the recursive arm of is_entity_name_expression: `export default a.b` is a
 # PropertyAccessExpression, whose bind arm is still unported, so the unit reports
 # rather than compares — UNGATED-because-unreachable. c24 is the export-specifier
@@ -32,7 +32,7 @@
 # so each got a file.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice29.sh 2>&1 | tee /tmp/battery29.log
 #
@@ -85,7 +85,7 @@ SPEC
 
 # ★ A NamespaceImport and a NamespaceExport share WrappedTypeData with a dozen
 # wrapper kinds, so their name slot is spelled `inner` and reaching it needs an arm
-# of its own in name_of (§3.5bb). These two rows are what makes that a measurement
+# of its own in name_of. These two rows are what makes that a measurement
 # rather than a claim: without the arm getDeclarationName answers the internal
 # `missing` name and the symbol is created outside every table.
 run "c3 name_of reaches a NamespaceImport's name through the WRAPPED slot" <<SPEC
@@ -395,7 +395,7 @@ SPEC
 # ★ c24 is the STRING form of an export specifier's name — `export { x as "default" }`.
 # This port stores no literal text, so the site REPORTS rather than answers, and a
 # control cannot make it answer differently: both the patched and the unpatched port
-# stop at the same marker. UNGATED-because-the-port-refuses, which is §3.5v's fourth
+# stop at the same marker. UNGATED-because-the-port-refuses, which is the fourth
 # reason arriving for a construct instead of a field.
 run "c24 (expected UNGATED-refused) a STRING export name is reported, not guessed" <<SPEC
 FILE $B

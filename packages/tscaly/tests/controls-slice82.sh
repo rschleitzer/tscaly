@@ -41,7 +41,7 @@
 # verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s
 #   packages/tscaly/tests/controls-slice82.sh 2>&1 | tee /tmp/battery82.log
@@ -147,7 +147,7 @@ tags_of() {
 # the tagpin reads only the FIRST stop, which for an async generator with a return
 # annotation is checkSignatureDeclaration's, one call earlier. So unwrapReturnType's
 # two arms — and the order the reference resolves their overlap in — were
-# indistinguishable on all four instruments, which is §3.5v's third row. **A row that
+# indistinguishable on all four instruments, which is the third row. **A row that
 # comes back silent because no instrument can see it is not a measurement; it is a
 # missing instrument**, and this is the cheapest one that fits.
 stops_of() {
@@ -652,7 +652,7 @@ p = sys.argv[1]; s = open(p).read()
 # checkCollisionsForDeclarationName removed from checkFunctionDeclaration — the other
 # named line.
 #
-# ★★★ PREDICTED SILENT AGAINST THE CORPUS AND IT WAS, AND THE ROW IS §3.5v's FIRST
+# ★★★ PREDICTED SILENT AGAINST THE CORPUS AND IT WAS, AND THE ROW IS THE FIRST
 # KIND RATHER THAN ITS SECOND. Neither of the function's two kind branches can fire
 # for a function declaration (IsClassLike, IsEnumDeclaration), so the five checks in
 # front of them are all this call site can add — and one of the five IS live here.

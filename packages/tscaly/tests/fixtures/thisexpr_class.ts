@@ -1,7 +1,7 @@
 // Slice 97, and the fixture the chapter opens on: the four class containers, which
 // is where `this` actually answers a type. The file is a MODULE (`export {}`) for
 // the reason propaccess_member.ts is one — a script's top-level names are merged
-// into globals upstream and this port builds no globals table (§3.11).
+// into globals upstream and this port builds no globals table.
 //
 // What the THISPIN reads off it: the CONTAINER the normalisation loop settled on,
 // the ARM of tryGetThisTypeAtEx that answered, and the type. An instance member

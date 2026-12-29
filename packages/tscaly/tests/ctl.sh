@@ -69,7 +69,7 @@
 #
 #     ★★ That is STRICTLY STRONGER than the second run it replaces, which is the
 #     only reason it is allowed to replace it. The old check compared four
-#     COUNTERS and could not see a change that does not move one — §3.5y records
+#     COUNTERS and could not see a change that does not move one — the rule records
 #     exactly that hole ("a comment does not move a count, so BASELINE AFTER
 #     RESTORE is green whether the edit survived or was reverted"). The
 #     fingerprint sees any byte of any input, in any file, including the ones
@@ -94,7 +94,7 @@
 #     infinite loop in the port: this script reads its spec from stdin, the run
 #     inherited it, and waited. `</dev/null` on the run.
 #
-#   ★ WHILE THIS IS RUNNING, THE SOURCE TREE BELONGS TO IT (§3.5y). An edit made
+#   ★ WHILE THIS IS RUNNING, THE SOURCE TREE BELONGS TO IT. An edit made
 #     between the patch and the restore is reverted; one made between controls is
 #     folded into the next control's baseline. Both look exactly like having made
 #     no edit.
@@ -117,7 +117,7 @@
 #                    pass) but weaker, and it is what most controls produce while
 #                    this port bails where the reference RECOVERS
 #   UNGATED          nothing moved. That is one of FOUR verdicts, not one — see
-#                    §3.5v (uncovered / unreachable / indistinguishable /
+#                    the four kinds (uncovered / unreachable / indistinguishable /
 #                    unmodelled) — and they need different answers.
 
 set -u
@@ -325,7 +325,7 @@ touch "$OUT/.built-from-patched-tree"
 #
 # First the file this control named, byte for byte against the copy taken before
 # the patch. Then every other input, through the fingerprint — which is what the
-# four-counter comparison here used to do and could not do well (§3.5y: a comment
+# four-counter comparison here used to do and could not do well (a comment
 # does not move a counter).
 if ! cmp -s "$WORK/orig" "$FILE"; then
   red "the tree did NOT come back — $FILE differs from the copy taken before the"

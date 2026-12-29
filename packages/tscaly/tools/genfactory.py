@@ -9,7 +9,7 @@
 # A hand transcription of 190 such quadruples is a transcription-slip machine, and a
 # slip here is a wrong CHILD ORDER — visible only as a wrong emit several transforms
 # away. So the port is derived from the reference's own text by this script, the way
-# §3.23 derives every reference table, against the port's own node records: each Go
+# every reference table here is derived, against the port's own node records: each Go
 # constructor parameter is mapped onto the port's NodeData arm and record field, by
 # name (snake case, `Type` → `type_node`) plus the override table below where the port
 # named a field differently or shares a record between kinds.
@@ -156,7 +156,7 @@ def map_field(name, gofield, record):
 FACTORY_TAIL = """
     ; ── visitor.go, hand-written ─────────────────────────────────────────────
 
-    ; The `Visit` callback (§3.18: the tag is the func value).
+    ; The `Visit` callback (the tag is the func value).
     procedure visit(mutable this, mutable node: ref[AstNode]) returns ref[AstNode]?
     {
         if visit_tag = VisitTagDeepClone
@@ -1765,7 +1765,7 @@ out()
 
 # ── the visitor ──
 out('''; ast.NodeVisitor. `visit_tag` names the callback the reference passes as a func
-; value (§3.18): the deep-clone visitor here, each transformer in its own slice.
+; value: the deep-clone visitor here, each transformer in its own slice.
 ; `hooks_tag` names the hook set: none, the emit context's, the deep clone's.
 define VisitTagNone: int 0
 define VisitTagDeepClone: int 1

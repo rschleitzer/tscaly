@@ -3,7 +3,7 @@
 // So this is `@d`, then the property named `[1]`, then a separate method.
 //
 // ★ The guard has been in this port since slice 5 and was UNREACHABLE until
-// slice 12: no text could reach it while `@` itself reported unported. A §3.5p
+// slice 12: no text could reach it while `@` itself reported unported. An expiring
 // claim expiring on the slice that owns it.
 //
 // ★ The line break is what makes this a RED rather than a matched-count gate.

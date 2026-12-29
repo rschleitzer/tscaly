@@ -7,7 +7,7 @@
 // `GetEmitModuleFormatOfFile(...) >= ModuleKindES2015`, and the oracle's stub
 // program answers ModuleKindNone for every file — which is BELOW ES2015, so the
 // check runs. The option-derived value (Checker.module_kind) is ES2022 and would
-// have made this fixture silent; §3.5cy's rule read in the direction that bites.
+// have made this fixture silent; the rule read in the direction that bites.
 //
 // ★★ THE MODULE-NESS IS THE OTHER HALF AND checker_collision_require_script.ts is
 // its negative: the report needs `IsSourceFile(GetDeclarationContainer(node)) &&

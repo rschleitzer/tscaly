@@ -40,10 +40,10 @@
 # gate one step earlier — in a JavaScript file a JSDoc type reaches the tree only
 # through the reparser, hung on a declaration that carries NodeFlagsHasJSDoc, and
 # check_source_element_worker reports `check-jsdoc-comments` and returns before the
-# switch: §3.5v row 2, UNREACHABLE, and no fixture can change it. So g26 lifts that
+# switch: UNREACHABLE, and no fixture can change it. So g26 lifts that
 # gate as a PREMISE and g27 stacks the guard removal on top — and the pair STILL
 # moved nothing on the first run, which is reason two and a different row of the
-# same table: §3.5v row 1, UNCOVERED. No unit of the corpus puts a `*` or a JSDoc
+# same table: UNCOVERED. No unit of the corpus puts a `*` or a JSDoc
 # type literal in a type slot the walk reaches, and the answer to that row is a
 # fixture. checker_jsdoc_type_in_js.js is it, and it is silent on both sides in the
 # baseline and TS8020 under g27 — which is what a guard being load-bearing looks
@@ -58,7 +58,7 @@
 # the tree before the first build is spent (slice 57's lesson), and the restore is
 # proven with `cmp` and survives a kill (slice 58's).
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice61.sh 2>&1 | tee /tmp/battery61.log
@@ -319,7 +319,7 @@ p = sys.argv[1]; s = open(p).read()
 #
 # ★ THE ANCHOR MOVED IN SLICE 62 and it is updated here rather than left to fail:
 # `type_literal_members_of` was replaced by the reference's own `member_list_of`
-# (§3.5br), and an old battery whose patch cannot apply reports *the row measures
+#, and an old battery whose patch cannot apply reports *the row measures
 # nothing* — a loud failure, but an instrument that has quietly stopped measuring
 # what its header claims. Renaming an accessor means walking the batteries.
 old = """        this.check_source_elements(AstNode.member_list_of(node))"""
@@ -648,7 +648,7 @@ p = sys.argv[1]; s = open(p).read()
 # tree only through the reparser, hung off a declaration that carries
 # NodeFlagsHasJSDoc — and check_source_element_worker reports
 # `check-jsdoc-comments` and RETURNS for any such node before the switch is
-# entered. So the guard is UNREACHABLE (§3.5v row 2), not merely uncovered, and no
+# entered. So the guard is UNREACHABLE, not merely uncovered, and no
 # fixture can change that. g26 and g27 lift the gate as their PREMISE and turn the
 # hole into a number.
 old = """        if Parser.is_in_js_file(node)

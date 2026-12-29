@@ -2,7 +2,7 @@
 // checkGrammarClassLikeDeclaration, and the first reader in this package of a
 // list's own RANGE.
 //
-// ★★★ IT IS WHY §3.5bq's SIDE TABLE HAD TO TRAVEL ON THE TREE. The span is
+// ★★★ IT IS WHY THE SIDE TABLE HAD TO TRAVEL ON THE TREE. The span is
 // `list.Pos()-len("<")` to `SkipTrivia(text, list.End())+len(">")`, and neither
 // end is derivable from the elements: an EMPTY list has none. The table was a
 // Parser field while the parser was its only reader; a Checker holds no Parser,

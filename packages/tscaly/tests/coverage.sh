@@ -90,7 +90,7 @@ for f, (d, t) in sorted(per.items(), key=lambda kv: -(kv[1][1] - kv[1][0])):
 
 # ── THE EMITTER CHAPTER (slice 229) — the same measure over the next reference packages ──
 #
-# §0.7 names what follows the checker: the emitter/printer, the transformers, module
+# What follows the checker: the emitter/printer, the transformers, module
 # resolution and the driver. This block counts them the way the checker was counted:
 # reference functions with a port, weighted by reference lines, per package. The port
 # files are the chapter's planned homes; a file that does not exist yet reads as 0 %.

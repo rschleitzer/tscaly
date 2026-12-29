@@ -52,7 +52,7 @@
 # the tree before the first build is spent (slice 57's lesson), and the restore is
 # proven with `cmp` and survives a kill (slice 58's).
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice60.sh 2>&1 | tee /tmp/battery60.log

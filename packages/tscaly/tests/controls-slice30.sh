@@ -17,7 +17,7 @@
 # declareClassMember and the members arm as unreachable — the exact debt slice 29
 # had to pay off for slice 28's c13.
 #
-# ★★ THREE ROWS ARE EXPECTED UNGATED and each names which of §3.5v's four reasons
+# ★★ THREE ROWS ARE EXPECTED UNGATED and each names which of the four reasons
 # it is, all three *unreachable* — and one of them, c24, only became so by being
 # measured; its header paragraph is the finding. c19 is the static-BLOCK arm of is_static: a
 # ClassStaticBlockDeclaration has no bind arm in the reference at all, so it never
@@ -38,7 +38,7 @@
 # c11 measures the other one, and c29 asks how many exports are NOT types.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice30.sh 2>&1 | tee /tmp/battery30.log
 #

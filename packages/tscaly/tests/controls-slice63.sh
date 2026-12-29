@@ -37,7 +37,7 @@
 # tree before a single build is spent (slice 57), and the restore is proven with
 # `cmp` and survives a kill (slice 58).
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice63.sh 2>&1 | tee /tmp/battery63.log
@@ -494,7 +494,7 @@ p = sys.argv[1]; s = open(p).read()
 # ★★★ g16 PLUS THE FUNCTION-BOUNDARY REPORT'S CODE SWAPPED. Against g16 — not against
 # the baseline — the only difference is the diagnostic number, and diagcheck goes red:
 # the report no fixture can reach is measured after all, and the measurement needed a
-# PREMISE rather than a fixture. That is §3.5v's distinction between UNCOVERED and
+# PREMISE rather than a fixture. That is the distinction between UNCOVERED and
 # UNREACHABLE, made with two rows, and it is slice 62's g19/g20 one dimension along.
 old = """        this.record_unported("check-function-or-constructor-symbol", AstNode.kind_of(node))
     }"""

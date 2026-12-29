@@ -8,7 +8,7 @@
 # Checker matched is 10 / 109 before and after everything below.
 #
 # ★★★ THIS BATTERY IS THE FIRST ONE THAT AIMS AT A LIST'S RANGE, and that is the
-# whole reason it has eighteen rows for two functions. §3.5bq built the side table
+# whole reason it has eighteen rows for two functions. The rule built the side table
 # with a measurement and no test, because no yardstick dumps a list's extent in
 # either direction; slice 51's three span computations are its first readers, so
 # f1 through f7 are the first controls in this package that can be red about a
@@ -21,7 +21,7 @@
 # or changes a code. Two of the rest (f16, f18) are COVERAGE claims — they can only
 # be broken by making the port measure LESS — and f17's only observable is an
 # UNPORTED TAG, which no counter here carries; all three are read off the numbers
-# they name instead (§3.5v's fourth kind).
+# they name instead (the fourth kind).
 #
 # ★★★ AND TWO ROWS CAME BACK UNGATED WITH A PROOF INSTEAD OF A GAP — f6 and f15,
 # both of them SPAN rows, both of them written expecting RED. An EMPTY list's range
@@ -44,7 +44,7 @@
 # THREADING, i.e. for the table travelling on the SourceFile at all, and the only
 # place that can be broken is where the parser hands it over.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice51.sh 2>&1 | tee /tmp/battery51.log
@@ -263,7 +263,7 @@ cat > "$WORK/f6.py" <<'PY'
 import sys
 p = sys.argv[1]
 s = open(p).read()
-# ★★★ UNGATED, AND WHAT IT PROVES IS THAT TWO SPELLINGS COINCIDE — §3.5v's fourth
+# ★★★ UNGATED, AND WHAT IT PROVES IS THAT TWO SPELLINGS COINCIDE — the fourth
 # kind and slice 50's f11 shape, arrived at by RUNNING the row rather than by
 # arguing it. An EMPTY delimited list's range is a POINT: `pos` is taken before the
 # first element and `end` after the last, and with no elements between them nothing

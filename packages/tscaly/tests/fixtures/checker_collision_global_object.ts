@@ -2,7 +2,7 @@
 // line on this file and reports NOTHING — and the fixture exists so that a control
 // can make it speak.
 //
-// ★★★ §3.5ap's RULE APPLIED ON PURPOSE: *a fixture that gates nothing is
+// ★★★ THE RULE APPLIED ON PURPOSE: *a fixture that gates nothing is
 // invisible until a CONTROL aims at it*. Every step of this check is ported and
 // every step is taken here — the name matches, the kind is not class-like, the
 // container is the SourceFile, the file is a module — and the LAST term is

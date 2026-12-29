@@ -12,7 +12,7 @@
 # {}][0]` abandoned the whole `?: undefined` fill and fell back to the UNWIDENED
 # union, at rc 0, because ONE sibling had no properties).
 #
-# ★★★ AND IT CANNOT RANK, WHICH IS THE HONEST THING TO SAY ABOUT IT (§3.5ho's
+# ★★★ AND IT CANNOT RANK, WHICH IS THE HONEST THING TO SAY ABOUT IT (the rule's
 # *an instrument that cannot rank is an instrument that cannot be read* — this one
 # is read anyway because the population is 82 lines, not 8 622). For most sites the
 # failure value and the empty answer COINCIDE: `has_excess_properties` with no

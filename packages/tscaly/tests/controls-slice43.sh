@@ -41,12 +41,12 @@
 # not *this many units have an infer type*; c1 is the row that counts those.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice43.sh 2>&1 | tee /tmp/battery43.log
 #
 # 1 baseline + 11 controls = 12 runs, about 7 minutes on an idle box. ★If it takes
-# hours, read §3.5ck before suspecting the battery.
+# hours, look at the machine before suspecting the battery.
 
 set -u
 cd "$(dirname "$0")/../../.."

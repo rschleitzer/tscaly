@@ -26,7 +26,7 @@
 # cannot see a diagnostic we FAIL to report. Every gated row therefore breaks its
 # claim in the direction that INVENTS a line, moves a span or changes a code.
 # f14/f15/f16 are the three that could only remove work, and each is printed with
-# the NUMBER that makes it a measurement rather than a shrug (§3.5cw's lesson: a
+# the NUMBER that makes it a measurement rather than a shrug (the lesson: a
 # row that says *ungated* and nothing else gets read as *nothing to see*).
 #
 # ★★ THE ROWS DO NOT GO THROUGH ctl.sh, for slice 48's reason: diagcheck reads the
@@ -35,7 +35,7 @@
 # diagcheck's BIN at it, leaves tests/out alone, restores the source and PROVES the
 # restore with `cmp`.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice54.sh 2>&1 | tee /tmp/battery54.log
@@ -192,7 +192,7 @@ import sys
 p = sys.argv[1]
 s = open(p).read()
 # ★ A CODE-ONLY row: same span, same order, one wrong number. It is the cheapest
-# demonstration that the dump compares the code (§3.5ck) and the reason the
+# demonstration that the dump compares the code and the reason the
 # four-way keyword switch above may collapse to one message without a keyword
 # string.
 old = """                            return this.grammar_error_on_node(node, DiagA_destructuring_declaration_must_have_an_initializer)
@@ -453,7 +453,7 @@ s = open(p).read()
 # reference does not have — but `record_unported` does not stop the WALK, only the
 # dump, so every diagnostic those units emit is emitted either way and diagcheck
 # reads 60/112 both times. The tag is the ONLY observable, which is exactly why
-# kind_has_no_check_arm is an argument about the reference's switch (§3.5cy) and not
+# kind_has_no_check_arm is an argument about the reference's switch and not
 # a measurement: no instrument in this package can fail on it.
 old = """        if k = KindAnyKeyword
             return true
@@ -474,7 +474,7 @@ cat > "$WORK/f15.py" <<'PY'
 import sys
 p = sys.argv[1]
 s = open(p).read()
-# ★★★ EXPECTED UNGATED WITH A NUMBER — §3.5cx's f7 in this slice's shape. Clip the
+# ★★★ EXPECTED UNGATED WITH A NUMBER — the f7 in this slice's shape. Clip the
 # whole arm and the counters must fall back to slice 53's coverage ON THIS CORPUS,
 # which is the only way to state a coverage claim from the other side. Read the
 # `speaking/diags` figures against the baseline; the delta is what this slice buys.

@@ -39,7 +39,7 @@
 #
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s
 #   packages/tscaly/tests/controls-slice67.sh 2>&1 | tee /tmp/battery67.log
@@ -525,7 +525,7 @@ p = sys.argv[1]; s = open(p).read()
 # static side and stops at checkTypeParameterListsIdentical instead. It is the
 # row that measures how much of this slice hangs on ONE statement: without it,
 # getTypeOfFuncClassEnumModule, the anonymous arm, getBaseTypeVariableOfClass and
-# getBaseConstructorTypeOfClass all have no reachable caller at all (§3.5be).
+# getBaseConstructorTypeOfClass all have no reachable caller at all.
 old = """        let static_type this.get_type_of_symbol(sym)
         if this.is_unported() <> unported_before
             return

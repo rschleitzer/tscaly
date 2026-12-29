@@ -22,7 +22,7 @@
 # means the claim has lost its witness.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice22.sh 2>&1 | tee /tmp/battery.log
 #
@@ -45,7 +45,7 @@
 #
 # ★★ Nothing was dropped from the CHECKING to buy that — the fingerprint sees any
 # byte of any input, where the four-counter comparison it replaces could not see a
-# change that does not move a counter (§3.5y's own hole). ctl.sh's header has the
+# change that does not move a counter (the rule's own hole). ctl.sh's header has the
 # argument.
 
 set -u

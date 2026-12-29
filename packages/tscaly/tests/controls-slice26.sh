@@ -19,14 +19,14 @@
 # never defined. Reading the code did not find that; checkdump.py did, and c3 is
 # the proof that it still would.
 #
-# ★ ONE ROW IS DELIBERATELY UNGATED and says which of §3.5v's four kinds it is:
+# ★ ONE ROW IS DELIBERATELY UNGATED and says which of the four kinds it is:
 # `keep = 0` for this artifact (the reference dump is compared UNCUT) cannot be
 # gated while our half is unported, because no comparison of a CORRECT dump happens
 # at all. It is *unreachable*, not uncovered — no fixture can reach it — and the
 # slice that makes our half answer owns it.
 #
 # Usage (c1 patches the source tree through ctl.sh and restores it; c2/c3 patch the
-# ORACLE and rebuild it, so nothing may edit the tree while this runs — §3.5y):
+# ORACLE and rebuild it, so nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/controls-slice26.sh 2>&1 | tee /tmp/battery26.log
 

@@ -7,9 +7,9 @@
 # and a static of one concept with the same name and the same parameter list mangle to ONE
 # Itanium symbol, the emitter keeps ONE body, the linker has nothing to object to because
 # only one definition exists, and the other call form then passes its first argument into
-# the wrong slot. §3.5fo cost a slice 470 lines that already existed; §3.5fw found a
+# the wrong slot. It cost one slice 470 lines that already existed; another found a
 # duplicate whose SECOND body was the richer one, invisible because both types PRINT the
-# same; §3.5gc took 28 stage-2 units down the day a `record_unported` stopped hiding one.
+# same; a third took 28 stage-2 units down the day a `record_unported` stopped hiding one.
 #
 # ★★★ AND THE CHECK HAS BEEN PROSE SINCE SLICE 134. Every one of those entries ends with
 # *run the one-line duplicate grep as the LAST step of every slice that added a helper*,

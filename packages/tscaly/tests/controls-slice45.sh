@@ -29,7 +29,7 @@
 #             one of those kinds — the enumeration is in binder.scaly below
 #             error_range_for_node and the reader that earns them is the CHECKER.
 #             A row whose UNGATED verdict is the finding needs its argument
-#             written down beside it (§3.5v's four verdicts), or the next reader
+#             written down beside it (the four verdicts), or the next reader
 #             takes it for a missing fixture.
 #             ★ RETARGETED IN SLICE 194: seven of the eight arms are ported, so
 #             the guard this row patches is the ONE that is left — the satisfies
@@ -48,12 +48,12 @@
 # wrong span) and the other reads the token AFTER it (a span outside the node).
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice45.sh 2>&1 | tee /tmp/battery45.log
 #
 # 1 baseline + 8 controls = 9 runs, about 5 minutes on an idle box. ★If it takes
-# hours, read §3.5ck before suspecting the battery.
+# hours, look at the machine before suspecting the battery.
 
 set -u
 cd "$(dirname "$0")/../../.."

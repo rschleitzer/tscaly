@@ -1,5 +1,5 @@
 // Slice 52. checkGrammarTypeParameterList reached through the FUNCTION, which is
-// the second caller of the check slice 51 ported and of §3.5cv's side table.
+// the second caller of the check slice 51 ported and of the side table.
 //
 // ★★ THE TABLE IS INDEXED BY THE LIST, NOT BY THE OWNER, so the row for a
 // function's `<>` is found by the same search as a class's — this unit is what

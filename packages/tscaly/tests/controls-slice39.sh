@@ -22,7 +22,7 @@
 #   c4..c8    the five modifiers, one row each. ModifierFlagsParameterProperty-
 #             Modifier is AccessibilityModifier | Readonly | Override, and a
 #             fixture carrying all five is worth nothing until a control aims at
-#             one of them (§3.5ap).
+#             one of them.
 #
 #   c9..c11   WHERE the property goes: the table (members, not exports), the
 #             class (off the TREE, not off the container register) and the parent
@@ -37,7 +37,7 @@
 #             way round is a well-formed wrong answer.
 #
 #   c16..c17  the two rows expected UNGATED with an UNREACHABILITY argument
-#             rather than a shrug (§3.5v): the predicate's KIND conjunct, which
+#             rather than a shrug: the predicate's KIND conjunct, which
 #             bind_parameter's own case label already decides, and the
 #             class-symbol null test, since every path into a class member has
 #             been through bindClassLikeDeclaration, which sets that slot or
@@ -45,7 +45,7 @@
 #             with the parent test gone, the very same marker FIRES.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice39.sh 2>&1 | tee /tmp/battery39.log
 #

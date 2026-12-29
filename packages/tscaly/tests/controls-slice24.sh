@@ -20,7 +20,7 @@
 # is a row's VERDICT: a RED row going UNGATED means the claim has lost its witness.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice24.sh 2>&1 | tee /tmp/battery24.log
 #
@@ -28,7 +28,7 @@
 # header for the arithmetic and for why the shared baseline is safe.
 #
 # ★★★ SEVENTEEN OF THE TWENTY-TWO ARE RED. The five that are not each get one of
-# §3.5v's four answers rather than being left as a bare "nothing moved", and two
+# the four answers rather than being left as a bare "nothing moved", and two
 # of them are the interesting kind:
 #
 #   c2   UNREACHABLE. The guard's second half asks whether the NODE ITSELF is

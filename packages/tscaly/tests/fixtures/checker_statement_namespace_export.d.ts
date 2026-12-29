@@ -10,7 +10,7 @@
 //
 // ★★ IT WAS FOUND BY ASKING WHAT IS LEFT AFTER THE CHAPTER, NOT BY READING THE ROW.
 // A work-list row is a claim about the reference, and nothing re-checks a claim once
-// it is on the list — which is the same shape as §3.5ci's marker whose stated blocker
+// it is on the list — which is the same shape as the marker whose stated blocker
 // never existed, and as this slice's own deferral that had already been paid for.
 export as namespace N;
 declare var v: number;

@@ -31,7 +31,7 @@
 # unit the slice unblocks. Measured on slice 112's tree: callgate 244 22 4 5 213 -> 244 0
 # 4 5 235, relgate rows -11 related -7 couldnotanswer -3, stopgate matched -17 speaking
 # -17 events -52. **Read the two STABLE deltas as the gate and the other two as a
-# reading**, or this file teaches the reader to ignore a red the way its own §3.5 note says.
+# reading**, or this file teaches the reader to ignore a red the way its own note says.
 #
 # ★ It runs in about 80 s (baseline plus one row) and needs a stage-1 run.sh tree. Run it
 # after any edit to battery-lib.sh, and read the gate lines rather than their colour.

@@ -5,13 +5,13 @@
 #
 # ★★★ THE ROW TO READ FIRST IS g05, because it is the only one that restores a defect
 # this port SHIPPED rather than a decision this slice made. `add_deep_clone_reparse`
-# copies the ROOT of a reparsed type and SHARES its children, and §3.5bf argued that was
+# copies the ROOT of a reparsed type and SHARES its children, and the rule argued that was
 # safe because *"every predicate the BINDER asks of a parent answers the same"*. A SCOPE
 # CHAIN IS THE PARENT CHAIN: `@template T` + `@typedef {T} Alias` resolves `T` through the
 # shared identifier, whose parent still names the original JSDocTypeExpression, so the
 # walk goes up the JSDoc comment instead of into the alias. It was invisible for as long
 # as the miss was a stop and INVENTED a TS2304 on fifteen units the hour it became a
-# report. §3.5p from the inside — a divergence justified by what one PHASE asks.
+# report. The rule from the inside — a divergence justified by what one PHASE asks.
 #
 # ★★★ AND THE SLICE'S OTHER TWO REPAIRS ARE THE SAME SHAPE, a claim that expired when the
 # wall behind it came down:
@@ -19,7 +19,7 @@
 #   g03/g04  getCannotFindNameDiagnosticForName was a CONSTANT at both its call sites.
 #            The message is chosen by the caller and consumed three functions down, where
 #            it was a stop — so `console` came out TS2304 and not TS2584, and `Map` in a
-#            type position TS2304 and not TS2583. §3.5ae exactly.
+#            type position TS2304 and not TS2583. The rule exactly.
 #   g17      report_type_argument_arity's own note said the reference *"FALLS THROUGH for
 #            a JS one"* and then claimed the JS half was covered by the stop above it.
 #            That stop is `missingAugmentsTag`, i.e. ExpressionWithTypeArguments ONLY; a
@@ -39,7 +39,7 @@
 # verdict instead.
 #
 # ★★ ONE SENTENCE FOR WHAT IS NOT A ROW: `checkAndReportErrorForInvalidInitializer` still
-# cannot fire (its guard is written by the KindPropertyDeclaration arm §3.5ao omits), and
+# cannot fire (its guard is written by the KindPropertyDeclaration arm the rule omits), and
 # `merge_symbol` is a chapter of its own — 10 stage-1 units stop at `merge-global-symbol`
 # where the reference MERGES the lib's declaration with the unit's, and a row that patches
 # a stop into a different stop measures the battery.

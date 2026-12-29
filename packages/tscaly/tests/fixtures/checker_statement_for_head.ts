@@ -17,7 +17,7 @@
 // 17 950 corpus units AND over this file, because the two diagnostics the file was
 // written for come from the OTHER call. `for (var ;;)` is the separating input:
 // an empty declaration list, TS1123, zero-width at the semicolon, and the list check
-// is the only thing in the port that produces it. ★§3.5v's UNCOVERED, twice over —
+// is the only thing in the port that produces it. ★THE UNCOVERED, twice over —
 // the corpus does not hold it and the first draft of this fixture did not either.
 //
 // ★ The last line is the negative: an ordinary `for` head must stay silent, or every

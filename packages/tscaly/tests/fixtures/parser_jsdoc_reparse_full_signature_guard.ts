@@ -4,7 +4,7 @@
 // Its ONE reader is the guard in the @template / @param / @returns arms.
 //
 // So the tag that FILLS it produces nothing visible at all, and the only way to
-// see it is through what it SUPPRESSES on a neighbouring tag — §3.5ao's rule
+// see it is through what it SUPPRESSES on a neighbouring tag — the rule
 // used as a fixture design rather than as a warning:
 //
 //   m()  @type fills the slot, so the @template beside it is dropped

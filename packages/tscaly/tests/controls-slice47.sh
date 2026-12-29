@@ -11,7 +11,7 @@
 # statement is ported. Everything the walk is made of (forEachASTNode's two
 # Reparsed conditions, skipForType's four exclusions, ast.IsPartOfTypeNode's twenty
 # arms, GetMeaningFromDeclaration's six, the nameless-import guard) is therefore
-# invisible to run.sh's counters — which is §3.5v's fourth kind of ungated row, and
+# invisible to run.sh's counters — which is the fourth kind of ungated row, and
 # the answer to it is an INSTRUMENT rather than a shrug:
 #
 #   c1..c6   patched through ctl.sh, measured by the five yardsticks' counters
@@ -26,7 +26,7 @@
 # the restore with `cmp`, which is ctl.sh's own rule and the one that matters most
 # here.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice47.sh 2>&1 | tee /tmp/battery47.log

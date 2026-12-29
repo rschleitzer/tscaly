@@ -31,13 +31,13 @@
 # BINDING-ELEMENT arm and the CLASS-LIKE arm are written from the reference and
 # every shape that reaches them at stage 1 stops in another chapter first
 # (get-type-for-binding-element-parent, check-decorators, get-late-bound-symbol).
-# g22 and g23 remove them and predict UNGATED — §3.5v's `uncovered`, filed with the
+# g22 and g23 remove them and predict UNGATED — the `uncovered`, filed with the
 # stop that covers it rather than left as a silence.
 #
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice107.sh 2>&1 | tee /tmp/battery107.log
@@ -225,7 +225,7 @@ mempin_of() {
 # pairing shifts by one — so `> "$2"` redirects the dumper's stdout INTO A CORPUS
 # FILE and half the tree is replaced by `cannot read …/rout/009997`. It is
 # invisible at stage 1, where no unit path has a space, which is why the pattern
-# survived several slices. See §3.5eu finding nine.
+# survived several slices.
 relgate() {
   local i=0 u
   rm -rf "$WORK/rout" "$WORK/rpairs"; mkdir -p "$WORK/rout"
@@ -252,7 +252,7 @@ relgate() {
 # differently moves TRUE against FALSE; a comparison that starts stopping moves
 # COULD-NOT-ANSWER; and a wrong arm number or a wrong flag word moves only the
 # CHECKSUM. ★★★The pair list is NUL-delimited and the concatenation goes through
-# `find | xargs cat` for §3.5eu finding nine's two reasons: one stage-2 unit's path
+# `find | xargs cat` for the two reasons: one stage-2 unit's path
 # contains a SPACE, which shifts an `xargs -n 2` pairing and redirects the dumper's
 # stdout into a CORPUS FILE, and `cat "$WORK"/kout/*` is *Argument list too long* at
 # 17 552 files — a gate that cannot RUN and a gate that cannot FAIL print the same
@@ -288,8 +288,8 @@ kindgate() {
 # arm from an arm with no input, which is the KINDPIN's argument arriving in a
 # second chapter.
 #
-# ★ NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu finding
-# nine's two reasons: one stage-2 unit's path contains a SPACE, which shifts an
+# ★ NUL-delimited and concatenated through `find | xargs cat`, for the
+#  two reasons: one stage-2 unit's path contains a SPACE, which shifts an
 # `xargs -n 2` pairing and redirects the dumper's stdout into a CORPUS FILE, and
 # `cat "$WORK"/fout/*` is *Argument list too long* at 17 552 files.
 forkgate() {
@@ -735,7 +735,7 @@ P['g12'] = ('''# isPropertyImmediatelyReferencedWithinDeclaration's `usage.End()
 # iteration later. So the term is reached and redundant, which is a third kind of
 # ungated and not the same as g13's unreachable. ★It is written because it is the
 # reference's line and a predicate narrowed to today's callers is what the next slice
-# re-invents wrongly (§3.5br, §3.5by); g25 says the pair is dead together too.''',
+# re-invents wrongly; g25 says the pair is dead together too.''',
 """old = '''        if AstNode.end_of(usage) > AstNode.end_of(declaration)
             return false'''
 new = '''        if false
@@ -890,7 +890,7 @@ P['g22'] = ('''# THE BINDING-ELEMENT ARM dropped — it answers TRUE for every b
 # not of the arm. `var [a = b, b = b] = [1, 2]` is the reference's own example, and
 # every spelling of it stops at get-type-for-binding-element-parent before the
 # resolver gets there — probed directly on both a destructuring and an object
-# pattern. ★★§3.5v calls this `uncovered`; the arm is written from the reference
+# pattern. ★★The rule calls this `uncovered`; the arm is written from the reference
 # because a predicate narrowed to today's callers is what the next slice
 # re-invents wrongly, and this row is what stops the next reader deleting it.''',
 """old = '''        if dk = KindBindingElement
@@ -918,7 +918,7 @@ P['g24'] = ('''# THE THREE DEFERRED-CONTEXT EXEMPTIONS dropped — JSDoc, a type
 # they are about is `let t: typeof w; let w = 1`, and a type query stops at
 # `get-type-from-type-query-node` before any name is resolved, which was verified by
 # building the patch by hand and finding it invents nothing there either. ★★It is
-# §3.5v's `unreachable` with the covering stop NAMED, which is the difference
+# the `unreachable` with the covering stop NAMED, which is the difference
 # between a row that measured something and a hole in the battery.''',
 """old = '''        if Checker.is_in_type_query(usage)
             return true

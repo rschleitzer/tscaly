@@ -135,7 +135,7 @@ mk('g06.py',
         ; numericNamesOnly needs a tuple on BOTH sides and both are reported above.''')
 
 # g07 — getUnmatchedProperty reading a STOPPED lookup as a MISSING property, which
-# is §3.5's `lookup_in_table` shape in the relation: it INVENTS a refusal for every
+# is the `lookup_in_table` shape in the relation: it INVENTS a refusal for every
 # name the global-object augment cannot answer about.
 mk('g07.py',
    '''                    let mark this.unported_mark()

@@ -12,7 +12,7 @@
 #   internal/tsoptions/parsinghelpers.go     parseCompilerOptions' switch: which option
 #                                            names set a CompilerOptions field, and how
 #
-# ★★★ WHY IT IS GENERATED: §3.23's argument. The declarations are 1 264 reference
+# ★★★ WHY IT IS GENERATED: the argument. The declarations are 1 264 reference
 # lines of data whose only readers are the tsconfig conversion; a slip (a string
 # option read as a path, an enum key missing) is not a compile error but an option
 # silently absent from one case's configuration.

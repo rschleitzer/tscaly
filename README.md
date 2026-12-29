@@ -59,7 +59,8 @@ when, and what it cost — memory included.
 
 ## Books
 
-Three handbooks, one DocBook document in [`book/`](book/README.md):
+Three handbooks, in English and in German, a DocBook document each in
+[`book/`](book/README.md):
 *Installation* (what is needed, building the compiler, a first run, the
 suite), the *User's Guide* (the program as it is, what is ported and what
 is not, how its answers and its speed compare with the original's) and the
@@ -72,6 +73,7 @@ checkout beside this repository (or the one `OUTFIT` names, its
 ```sh
 book/tools/set.sh pdf out                    # out/tscaly-install.pdf, tscaly-user.pdf, tscaly-developer.pdf
 SET_PDFS=.. book/tools/set.sh html out/html  # the pages of all three, index.html first
+book/tools/set.sh pdf out de                 # the German books, into out/de
 ```
 
 The commands the books show with their output are examples, and a script

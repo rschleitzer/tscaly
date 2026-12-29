@@ -29,14 +29,14 @@
 # create_normalized_type_reference, get_parameter_count, has_effective_rest_parameter,
 # get_min_argument_count, get_effective_rest_type, get_non_array_rest_type,
 # widen_type_inferred_from_initializer, and the printer's three type-to-string stops.
-# Every one of them is answered in the same commit, which is §3.5p's rule about a
+# Every one of them is answered in the same commit, which is the rule about a
 # diagnostic that arrives later reading as a new bug.
 #
 # ★★ WHAT HAS NO ROW, in one sentence each: the TypePredicate arm and the CONSTRUCT half
 # of the quick path are both unreachable behind a wall of another chapter
 # (get-type-predicate-of-signature and is-constructor-accessible), so their fixtures are
 # UNPORTED by construction and the stop TAG is the whole witness — a fixture that
-# contains a construct is not a fixture that reaches it (§3.5ap). And the tuple target's
+# contains a construct is not a fixture that reaches it. And the tuple target's
 # numbered PROPERTIES and its `length` type are members rather than names, so nothing
 # the T section prints can see them at stage 1; g03 and g04 are kept anyway as the
 # measurement that says so.

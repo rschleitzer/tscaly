@@ -8,7 +8,7 @@
 // mask is 0, lookup_symbol answers null on its first line, and the report is
 // never reached. TS2302, TS2562 and TS2467 wait for a caller in a TYPE position,
 // which this port does not have yet. The reference answers TS2304 on both lines
-// below, which is the port's own wall (§3.11) and a documented LOSS.
+// below, which is the port's own wall and a documented LOSS.
 //
 // ★ The fourth step — the enum member reached from another file — IS reachable,
 // because EnumMember is part of SymbolFlagsValue; its report is dead behind

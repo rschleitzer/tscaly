@@ -13,7 +13,7 @@
 // modifier only when canFollowModifier says so, and `@` is not in that set, so
 // the list ended at `declare` and the guard was never reached. canFollowExport-
 // Modifier, by contrast, admits `@` explicitly. A control aimed through a token
-// that cannot reach the site measures nothing (§3.5v, and slice 9's rule that a
+// that cannot reach the site measures nothing (and slice 9's rule that a
 // red is not self-validating, seen from the ungated side).
 declare const d: any;
 

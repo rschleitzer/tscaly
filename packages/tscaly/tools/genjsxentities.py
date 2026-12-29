@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """genjsxentities.py — writes packages/tsbase/0.1.0/tsbase/JsxEntities.scaly from the
 reference's entity table (transformers/jsxtransforms/jsx.go, `var entities = map[string]rune`),
-as a generated if-chain (§3.23: a lookup table the reference builds as data becomes a
+as a generated if-chain (a lookup table the reference builds as data becomes a
 GENERATED function). Idempotent; tools/gencheck.sh runs it."""
 import os, re, sys
 import portfiles

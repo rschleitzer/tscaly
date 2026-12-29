@@ -45,7 +45,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice101.sh 2>&1 | tee /tmp/battery101.log
@@ -202,7 +202,7 @@ mempin_of() {
 # pairing shifts by one — so `> "$2"` redirects the dumper's stdout INTO A CORPUS
 # FILE and half the tree is replaced by `cannot read …/rout/009997`. It is
 # invisible at stage 1, where no unit path has a space, which is why the pattern
-# survived several slices. See §3.5eu finding nine.
+# survived several slices.
 relgate() {
   local i=0 u
   rm -rf "$WORK/rout" "$WORK/rpairs"; mkdir -p "$WORK/rout"
@@ -546,7 +546,7 @@ P['g13'] = ('''# The BooleanLike/Boolean arm dropped. PREDICTION: UNGATED OR NEA
 new = """"""''')
 
 P['g14'] = ('''# The ESSymbolLike/ESSymbol arm dropped. PREDICTION: UNGATED — a symbol-typed
-# expression needs the globals table (§3.11) to be typed at all.''',
+# expression needs the globals table to be typed at all.''',
 '''old = """        if (s & TypeFlagsESSymbolLike) <> 0
         {
             if (t & TypeFlagsESSymbol) <> 0
@@ -557,7 +557,7 @@ new = """"""''')
 P['g15'] = ('''# The UNDEFINED arm dropped. PREDICTION: `var v: void = undefined` and
 # `var u: undefined = undefined` change verdict — but only where `undefined` is
 # typed, and that name is a GLOBAL this port does not resolve, so the corpus half
-# may be smaller than the fixture half. A row about §3.11 as much as about the arm.''',
+# may be smaller than the fixture half. A row about the globals table as much as about the arm.''',
 '''old = """        if (s & TypeFlagsUndefined) <> 0
         {
             if Checker.strict_null_checks() = false

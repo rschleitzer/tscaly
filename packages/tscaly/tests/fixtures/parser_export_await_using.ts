@@ -4,5 +4,5 @@
 // path always has one: the fallthrough made a MissingDeclaration for `export`
 // plus a second statement for the rest, with one diagnostic and rc 0, where the
 // reference makes a single VariableStatement whose declaration list carries the
-// Using|AwaitUsing flags (6). §3.5bn.
+// Using|AwaitUsing flags (6).
 export await using x = null;

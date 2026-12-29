@@ -36,7 +36,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice108.sh 2>&1 | tee /tmp/battery108.log
@@ -44,7 +44,7 @@
 # ★★★ IT COSTS 35 s OF BASELINE PLUS ~50 s PER ROW — about 31 MINUTES for all 36, and
 # that number is MEASURED (baseline alone, baseline+1, baseline+3, baseline+4 heavy).
 # The first draft of this header said *2 h 20 min*, inferred from how often its author
-# looked at the log rather than from a clock. See the method note in §4.
+# looked at the log rather than from a clock.
 #
 # ★★ A ROW FILTER (slice 100). `controls-slice108.sh g05 g08` runs the baseline and
 # then only the named rows. ★The baseline is NEVER skipped: every verdict below is a
@@ -66,7 +66,7 @@ CASES=$PKG/tests/out/cases
 # of them are written for arms with NO INPUT and say so in their own headers
 # (callres_rest_parameter, callres_error_target, callres_new_no_arguments); they are
 # pinned anyway, because a fixture that gates nothing is invisible until a control
-# aims at it (§3.5ap), and controls below aim at all three.
+# aims at it, and controls below aim at all three.
 PINFILES="
 $FIX/callres_arity_ok.ts
 $FIX/callres_arity_wrong.ts
@@ -246,7 +246,7 @@ callpin_of() {
 # pairing shifts by one — so `> "$2"` redirects the dumper's stdout INTO A CORPUS
 # FILE and half the tree is replaced by `cannot read …/rout/009997`. It is
 # invisible at stage 1, where no unit path has a space, which is why the pattern
-# survived several slices. See §3.5eu finding nine.
+# survived several slices.
 relgate() {
   local i=0 u
   rm -rf "$WORK/rout" "$WORK/rpairs"; mkdir -p "$WORK/rout"
@@ -273,7 +273,7 @@ relgate() {
 # differently moves TRUE against FALSE; a comparison that starts stopping moves
 # COULD-NOT-ANSWER; and a wrong arm number or a wrong flag word moves only the
 # CHECKSUM. ★★★The pair list is NUL-delimited and the concatenation goes through
-# `find | xargs cat` for §3.5eu finding nine's two reasons: one stage-2 unit's path
+# `find | xargs cat` for the two reasons: one stage-2 unit's path
 # contains a SPACE, which shifts an `xargs -n 2` pairing and redirects the dumper's
 # stdout into a CORPUS FILE, and `cat "$WORK"/kout/*` is *Argument list too long* at
 # 17 552 files — a gate that cannot RUN and a gate that cannot FAIL print the same
@@ -309,8 +309,8 @@ kindgate() {
 # arm from an arm with no input, which is the KINDPIN's argument arriving in a
 # second chapter.
 #
-# ★ NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu finding
-# nine's two reasons: one stage-2 unit's path contains a SPACE, which shifts an
+# ★ NUL-delimited and concatenated through `find | xargs cat`, for the
+#  two reasons: one stage-2 unit's path contains a SPACE, which shifts an
 # `xargs -n 2` pairing and redirects the dumper's stdout into a CORPUS FILE, and
 # `cat "$WORK"/fout/*` is *Argument list too long* at 17 552 files.
 forkgate() {
@@ -340,7 +340,7 @@ forkgate() {
 # diff: a call site that stops being wired moves the ROW count; an arm that answers
 # differently moves RESOLVED against COULD-NOT-ANSWER; a singleton returned where a
 # candidate belongs moves UNTYPED or ERROR; and a wrong arity column moves only the
-# CHECKSUM. ★NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu
+# CHECKSUM. ★NUL-delimited and concatenated through `find | xargs cat`.5eu
 # finding nine's two reasons.
 callgate() {
   local i=0 u
@@ -734,7 +734,7 @@ P['g09'] = ('''# THE TS2348 ARM — `Value of type is not callable. Did you mean
 # PREDICTION: diagpin RED on callres_not_callable, and diagcheck GREEN because the
 # code CHANGES rather than disappearing: the fallthrough reports TS2349 at the same
 # span, which is a substitution and not a subsequence violation. ★★That is exactly
-# the shape §3.5's rule about diagcheck warns of, and the diagpin is the partner
+# the shape the rule about diagcheck warns of, and the diagpin is the partner
 # that sees it.''',
 """old = '''            if num_construct <> 0
             {

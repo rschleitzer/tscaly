@@ -284,7 +284,7 @@ mk('g17.py',
 # the reason was in the FIXTURE and not in the port: `jsx_expression_comma.tsx`
 # PARENTHESISED its comma, and a ParenthesizedExpression is not an
 # IsCommaExpression. The fixture contained the construct and did not reach the
-# report — §3.5ap read from the fixture's side, and a row is the only thing that
+# report — the rule read from the fixture's side, and a row is the only thing that
 # says so.
 mk('g18.py',
    '''            if AstNode.binary_operator_kind(e as ref[AstNode]) = KindCommaToken

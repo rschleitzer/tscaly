@@ -6,7 +6,7 @@ for a whole CASE under the case's own `// @option:` directives, against the refe
 OWN `.js` baseline per case — typescript-go's testdata/baselines/reference/submodule
 (compiler/ and conformance/), the output its compiler runner accepted. The TypeScript
 submodule's tests/baselines/reference are Strada's, and the `.js.diff` files beside the
-reference's record where the two disagree (slice 244, §3.5jq 1).
+reference's record where the two disagree (slice 244).
 
 The seventh yardstick (tests/oracle/batch.go, dumpEmit) compares one UNIT under the
 DEFAULT options; its header names this one as the driver chapter's. What this one

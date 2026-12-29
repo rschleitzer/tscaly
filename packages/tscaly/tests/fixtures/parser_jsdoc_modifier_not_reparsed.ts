@@ -3,7 +3,7 @@
 // ROOT and a modifier list has none. Cloning each element through the stamping
 // helper gave every modifier the flag. The tree, the spans and the kinds all
 // agree either way — this is one bit in one word, and only the parser yardstick
-// prints it. §3.5bo.
+// prints it.
 //
 // Two hosts, one helper: the `const` of a constrained @template (which only
 // takes the transformed branch when a constraint is present), and the `export`

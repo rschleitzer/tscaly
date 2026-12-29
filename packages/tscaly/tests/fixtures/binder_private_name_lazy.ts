@@ -4,7 +4,7 @@
 // ★★★ GetSymbolId is LAZY upstream — the id is assigned on first request, by CAS
 // into a field whose zero value means unassigned — and this port's per-file
 // counter reproduces that only because it kept the laziness. Assign at symbol
-// CREATION instead, which is the shape §3.10 argues for node ids, and every
+// CREATION instead, which is the shape the rule argues for node ids, and every
 // class after the first idless one is numbered wrong while every name still
 // looks well formed. The numbers are the only place the difference shows.
 class A {

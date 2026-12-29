@@ -29,7 +29,7 @@
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice89.sh 2>&1 | tee /tmp/battery89.log
@@ -352,7 +352,7 @@ new = """        let expr callee as ref[AstNode]
 P['g05'] = ('''# The SUPER branch never taken. PREDICTION: UNGATED, and it is a proof rather than
 # a hole — checkExpression of a bare `super` lands on the DISPATCH's
 # `check-super-expression` with the same detail, so the two spellings coincide
-# (§3.5v's fourth verdict).''',
+# (the fourth verdict).''',
 '''old = """        if AstNode.kind_of(expr) = KindSuperKeyword
         {"""
 new = """        if false

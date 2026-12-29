@@ -5,7 +5,7 @@
 //
 // ★ The stop this replaces went from ONE unit to thirteen the moment the enum
 // chapter let those units reach it, which is why it is in this slice and not a
-// later one: a diagnostic that arrives later reads as a new bug (§3.5p).
+// later one: a diagnostic that arrives later reads as a new bug.
 //
 // ★★ The report's SECOND half is not here and cannot be: it is behind
 // `isolatedModules || verbatimModuleSyntax`, neither of which the oracle's stub

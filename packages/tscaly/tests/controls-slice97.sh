@@ -41,7 +41,7 @@
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice97.sh 2>&1 | tee /tmp/battery97.log
@@ -173,7 +173,7 @@ thispin_of() {
 # WHITESPACE, the stage-2 corpus holds one unit whose name contains a space, and
 # from it onward the `-n 2` pairing shifts by one — which redirects the dumper's
 # stdout INTO A CORPUS FILE. Invisible at stage 1, where no unit path has a space.
-# See §3.5eu finding nine.
+#
 thisgate() {
   local i=0 u
   rm -rf "$WORK/tout" "$WORK/tpairs"; mkdir -p "$WORK/tout"
@@ -680,7 +680,7 @@ P['g28'] = ('''# the globalThis STOP removed, so a `this` at the top level of a 
 # through to nothing. PREDICTION: STOPPIN RED on thisexpr_stops.ts and diagcheck
 # RED — without the stop the chapter reports TS2683 where the reference answers the
 # globals table's type. The row that says a stop is an ANSWER this port must not
-# give (§3.11).''',
+# give.''',
 '''old = """                this.record_unported("global-this-type", KindSourceFile)
                 return null"""
 new = """                if false

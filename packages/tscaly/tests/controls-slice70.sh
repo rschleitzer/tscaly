@@ -31,7 +31,7 @@
 #
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s
 #   packages/tscaly/tests/controls-slice70.sh 2>&1 | tee /tmp/battery70.log
@@ -477,7 +477,7 @@ p = sys.argv[1]; s = open(p).read()
 # The truthiness follow-up report dropped — the condition is checked and the
 # remaining half is silently skipped. PREDICTION: pin red on the if/switch
 # fixture, which then falls through to the switch's row. ★This is the shape
-# §3.5ae warns about — a step that is silently not taken is invisible from both
+# the rule warns about — a step that is silently not taken is invisible from both
 # sides — so the row exists to show the report is load-bearing.
 old = """        this.record_unported("check-truthiness-of-type", AstNode.kind_of(node as ref[AstNode]))
 """

@@ -33,7 +33,7 @@
 # re-parenting call. It is in this battery because the checker is the only reader
 # that can see it.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice50.sh 2>&1 | tee /tmp/battery50.log

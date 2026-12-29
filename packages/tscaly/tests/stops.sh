@@ -25,7 +25,7 @@
 #
 # So the prediction was true of 2 of 92 and the chapter is gated on `checkIdentifier`
 # — and behind that on a globals table this port does not build and a lib file it
-# does not load (§3.11). **None of that is visible in a histogram of firsts.**
+# does not load. **None of that is visible in a histogram of firsts.**
 #
 # ── what it measures ────────────────────────────────────────────────────────
 #

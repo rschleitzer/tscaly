@@ -29,7 +29,7 @@
 # The recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice94.sh 2>&1 | tee /tmp/battery94.log
@@ -66,7 +66,7 @@ $FIX/flowwalk_matching.ts
 # does not merely change a printed NAME: it removes the BASE CASE of the printer's
 # recursion, so `type_to_string` -> `format_union_types` -> collapse to booleanType
 # -> `type_to_string` never terminates and the process grows until the machine
-# does. §3.5ec recorded this gap and did not close it (*"run.sh runs both dumpers
+# does. The rule recorded this gap and did not close it (*"run.sh runs both dumpers
 # with no time limit, so a control that loops is bounded by RAM rather than by the
 # harness ... timeout(1) is not on macOS"*); `perl -e 'alarm N; exec @ARGV'` is on
 # every box this repo builds on, costs ~10 ms and kills at N seconds with rc 142.
@@ -176,7 +176,7 @@ unionpin_of() {
 # WHITESPACE, the stage-2 corpus holds one unit whose name contains a space, and
 # from it onward the `-n 2` pairing shifts by one — which redirects the dumper's
 # stdout INTO A CORPUS FILE. Invisible at stage 1, where no unit path has a space.
-# See §3.5eu finding nine.
+#
 flowgate() {
   local i=0 u
   rm -rf "$WORK/flowout" "$WORK/pairs"; mkdir -p "$WORK/flowout"

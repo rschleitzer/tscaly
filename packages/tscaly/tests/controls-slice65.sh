@@ -41,7 +41,7 @@
 # for the same reason: diagcheck is the per-row cost and it scales with the corpus
 # (1 200 units against 17 969), so a row goes from ~2 s to ~50 s.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~13 s
 #   packages/tscaly/tests/controls-slice65.sh 2>&1 | tee /tmp/battery65.log
@@ -466,7 +466,7 @@ import sys
 p = sys.argv[1]; s = open(p).read()
 # ★★ THE ALIAS ARM ANSWERING SILENTLY INSTEAD OF REPORTING. resolveAlias is the one
 # hole inside getDeclarationSpaces, and DeclarationSpacesNone is the answer that
-# looks harmless: no space means no intersection means no report. §3.5bk's shape
+# looks harmless: no space means no intersection means no report. The shape
 # exactly — the row asks how many units of the corpus reach it.
 #
 # ★★★ ITS FIRST DRAFT WAS AIMED AT THE WRONG ONE OF FOUR IDENTICAL STOPS AND CAME
@@ -534,7 +534,7 @@ p = sys.argv[1]; s = open(p).read()
 # exact substitution once, on `export = x` twice, and the difference needs a
 # declaration kind with no name SLOT among a reporting merge's declarations. The row
 # says whether the corpus holds one; the substitution was refused up front either
-# way (§3.5br).
+# way.
 old = """                let name this.name_of_declaration(d)"""
 new = """                let name AstNode.name_of(d)"""
 assert s.count(old) == 1, s.count(old)

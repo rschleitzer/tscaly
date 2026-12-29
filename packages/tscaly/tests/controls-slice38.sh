@@ -13,7 +13,7 @@
 #
 #   c1..c3    what the slice UNLOCKS: the two arms, and the pass itself.
 #
-#   c4..c7    THE CONDITION OF THE PASS, which is what §3.5l says has to be
+#   c4..c7    THE CONDITION OF THE PASS, which is what the rule says has to be
 #             ported exactly rather than approximated. That a second pass exists
 #             is not the claim — WHEN it runs and WHICH scope each entry is
 #             resolved in is. c4 binds immediately, c5 drops the per-entry
@@ -33,14 +33,14 @@
 #             an anonymous `computed` symbol plus a collection on ONE internal
 #             `assignment` symbol — and the IsDynamicName arm this slice had to
 #             port to reach it, whose old marker carried a claim that had already
-#             expired (§3.5p).
+#             expired.
 #
 #   c31..c36  the LOOKUP: lookupName's two halves and its ExportSymbol hop,
 #             lookupEntity's recursion through getInitializerSymbol, and the two
 #             rows that record the `this` branch's verdict rather than gate it.
 #
 # ★★★ THREE ROWS ARE EXPECTED TO COME BACK UNGATED WITH AN ARGUMENT, NOT WITH A
-# SHRUG (§3.5v), and two of them are one finding seen twice: the deferred pass
+# SHRUG, and two of them are one finding seen twice: the deferred pass
 # restores TWO of the three container registers, and `this_container` is null by
 # the time it runs — bindContainer put it back when the walk of the SourceFile
 # returned. So lookupEntity's `this` branch and everything under
@@ -50,7 +50,7 @@
 # caller and provably so.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice38.sh 2>&1 | tee /tmp/battery38.log
 #
@@ -108,9 +108,9 @@ FILE $B
 >>>NEW
 SPEC
 
-# ── group 2: the CONDITION of the pass (§3.5l) ───────────────────────────────
+# ── group 2: the CONDITION of the pass ───────────────────────────────
 #
-# ★★★ The rule §3.5l states is that a second pass is its own slice BUT its
+# ★★★ The rule is that a second pass is its own slice BUT its
 # condition has to be ported exactly, and c4 is that rule's whole content here: a
 # port that bound the expando where it met it would agree on every file whose
 # assignment comes AFTER the declaration it extends — which is most of them — and

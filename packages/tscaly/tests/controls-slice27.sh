@@ -24,7 +24,7 @@
 # and half of these rows would be UNGATED for a reason that says nothing about the
 # claim.
 #
-# ★★★ TWO OF THOSE NINE WERE WRITTEN BECAUSE A ROW ASKED FOR THEM, which is §3.5ap
+# ★★★ TWO OF THOSE NINE WERE WRITTEN BECAUSE A ROW ASKED FOR THEM, which is the rule
 # from the useful end: c1 and c2 — the two ORDER claims, the ones this battery exists
 # for — came back UNGATED on the first pass, and neither was unreachable. The order
 # of a bind is observable only where two declarations or two DIAGNOSTICS of one
@@ -44,7 +44,7 @@
 # missing arm and a reported one.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice27.sh 2>&1 | tee /tmp/battery27.log
 #
@@ -189,7 +189,7 @@ SPEC
 # signed. This row asks whether any unit this slice binds can tell the difference —
 # an internal name is made by `bindAnonymousDeclaration` and by the nameless
 # declaration kinds, all of which are still unported, so the honest expectation is
-# UNGATED-because-unreachable (§3.5v) and the row is here to say which of the four
+# UNGATED-because-unreachable and the row is here to say which of the four
 # it is rather than to leave it unstated.
 
 run "c10 the table sort compares name bytes as SIGNED" <<SPEC

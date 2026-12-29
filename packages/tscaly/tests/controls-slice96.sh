@@ -23,7 +23,7 @@
 # ★★★ AND THE FINDING THE INSTRUMENT MADE BEFORE A SINGLE CONTROL RAN: over the
 # 1 403 units of the tree the PROPGATE reads **13, ALL THIRTEEN FROM THE SEVEN
 # FIXTURES THIS SLICE ADDS.** The real corpus contributes ZERO. Every one of the
-# 366 arrivals stops at its own RECEIVER — 135 at `resolve-name-not-found` (§3.11's
+# 366 arrivals stops at its own RECEIVER — 135 at `resolve-name-not-found` (the
 # globals table) and 95 at `check-this-expression` — so the chapter answers and the
 # corpus cannot feed it. **Those are two different states and only a pin tells them
 # apart**: the stop log says the row closed, and without this gate that would read
@@ -42,7 +42,7 @@
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice96.sh 2>&1 | tee /tmp/battery96.log
@@ -173,7 +173,7 @@ proppin_of() {
 # WHITESPACE, the stage-2 corpus holds one unit whose name contains a space, and
 # from it onward the `-n 2` pairing shifts by one — which redirects the dumper's
 # stdout INTO A CORPUS FILE. Invisible at stage 1, where no unit path has a space.
-# See §3.5eu finding nine.
+#
 propgate() {
   local i=0 u
   rm -rf "$WORK/tout" "$WORK/tpairs"; mkdir -p "$WORK/tout"
@@ -523,7 +523,7 @@ new = """                if true
 P['h13'] = ('''# The typeOnlyExportStarMap guard removed. PREDICTION: ungated with an argument —
 # it fires only for a name found in the members of a VALUE MODULE's type, i.e.
 # `export type * from` seen through `import * as ns`, and no fixture writes one.
-# The row is the containment proof §3.5bk asks of an arm that reports.''',
+# The row is the containment proof the rule asks of an arm that reports.''',
 '''old = """                        if (Symbol.flags_of(owner as ref[Symbol]) & SymbolFlagsValueModule) <> 0
                         {
                             this.record_unported("type-only-export-star-map", Symbol.flags_of(owner as ref[Symbol]))
@@ -553,7 +553,7 @@ new = """        if false
 
 P['h16'] = ('''# The resolvedSymbol slot is not written. PREDICTION: PROPPIN RED on
 # propaccess_member.ts alone, at the CHAIN — `o.inner.x` reads what `o.inner`
-# wrote, and nothing else in these fixtures asks. The row is the reader §3.5be
+# wrote, and nothing else in these fixtures asks. The row is the reader the rule
 # demands of a slot, made visible.''',
 '''old = """        let links this.symbol_node_link_of(node)
         set links.resolved_symbol: p"""

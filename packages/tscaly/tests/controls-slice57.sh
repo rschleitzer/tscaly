@@ -19,7 +19,7 @@
 #
 # ★★★ AND IT IS THE INSTRUMENT FOR THE TWO ACCESSOR WIDENINGS, which no
 # diagnostic can reach either. type_parameters_of and heritage_clauses_of were
-# both narrowed to their callers (§3.5br, fifth and sixth time); t3 and t4 take
+# both narrowed to their callers (fifth and sixth time); t3 and t4 take
 # the new arm out again and the pin says what that costs.
 #
 # ★★ THE PIN SAYS WHAT CHANGED, NEVER WHAT IS RIGHT. It compares this port
@@ -36,7 +36,7 @@
 # ★ TWO ROWS PATCH ast.scaly RATHER THAN checker.scaly, which is why `control`
 # takes the file as an argument. The restore check is per row and per file.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice57.sh 2>&1 | tee /tmp/battery57.log
@@ -226,7 +226,7 @@ p = sys.argv[1]
 s = open(p).read()
 # ★ A CODE-ONLY row, same span and same order — the cheapest demonstration that
 # the dump compares the code, and the reason these two reports may be transcribed
-# without their message arguments (§3.5ct).
+# without their message arguments.
 old = """                return this.grammar_error_on_first_token(clause, DiagInterface_declaration_cannot_have_implements_clause)
 """
 new = """                return this.grammar_error_on_first_token(clause, DiagX_extends_clause_already_seen)
@@ -418,7 +418,7 @@ cat > "$WORK/t3.py" <<'PY'
 import sys
 p = sys.argv[1]
 s = open(p).read()
-# ★★★ THE ROW FOR THE §3.5br WIDENING, AND ONLY THE PIN CAN SEE IT. The accessor
+# ★★★ THE ROW FOR THE WIDENING, AND ONLY THE PIN CAN SEE IT. The accessor
 # was narrowed to its callers and answered null for an interface; putting it back
 # that way makes checkTypeParameters see no type parameters at all, so
 # `interface never<T> {}` stops reporting `check-type-parameter` and answers

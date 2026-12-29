@@ -28,7 +28,7 @@
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~35 s
 #   packages/tscaly/tests/controls-slice86.sh 2>&1 | tee /tmp/battery86.log

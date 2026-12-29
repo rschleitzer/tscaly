@@ -10,7 +10,7 @@
 //                                                   resolves with the NAMESPACE
 //                                                   meaning and then reads that
 //                                                   namespace's exports
-//   Missing      resolve-name-not-found           — the globals table (§3.11), and
+//   Missing      resolve-name-not-found           — the globals table, and
 //                                                   the row this slice makes the
 //                                                   corpus head
 declare namespace N {

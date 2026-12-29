@@ -12,7 +12,7 @@
 // ★★ WHAT THE ARM WOULD DO IS OR TOGETHER THE SPACES OF EVERYTHING THE ALIAS TARGET
 // DECLARES, which is `c.resolveAlias`, i.e. the whole of getTargetOfAliasDeclaration
 // — the `check-alias-symbol` row of the work list. Answering DeclarationSpacesNone
-// instead would be §3.5bk's silent wrong answer: no space means no intersection
+// instead would be the silent wrong answer: no space means no intersection
 // means no report, and the check would go quiet for every merge that includes an
 // import.
 export {};

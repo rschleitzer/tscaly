@@ -19,5 +19,5 @@ const c = <>text</div>;
 // the trivia skip in the report's start can matter — the reference's own comment
 // names this shape: "We want the error span to cover only 'Foo.Bar' in
 // < Foo.Bar >". Without it that skip is UNGATED, and the verdict is UNCOVERED
-// rather than unreachable (§3.5v).
+// rather than unreachable.
 const d = < div.sub >

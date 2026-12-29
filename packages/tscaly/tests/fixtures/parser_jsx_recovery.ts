@@ -5,7 +5,7 @@
 // whether the token belongs to one of them.
 //
 // ★★★ THESE UNITS DO NOT GATE THAT ARM, and saying so is the point — a fixture whose
-// header claims a gate it does not have is the §3.5ap trap. Measured: the control
+// header claims a gate it does not have is the same trap. Measured: the control
 // that makes is_list_terminator(PCJsxChildren) answer `false` is UNGATED even with
 // all three units below, and the reason is structural rather than a coverage gap.
 // is_in_some_parsing_context asks is_list_element(k, true) FIRST, and

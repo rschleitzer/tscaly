@@ -30,7 +30,7 @@
 #
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~25 s
 #   packages/tscaly/tests/controls-slice69.sh 2>&1 | tee /tmp/battery69.log
@@ -700,7 +700,7 @@ import sys
 p = sys.argv[1]; s = open(p).read()
 # ★★★ THE DIRECTIVE READ AS ENABLED WHENEVER IT IS PRESENT — `@ts-nocheck` becomes
 # `@ts-check`. This is the tristate collapsed to a boolean, and it is the row that
-# says the third state is load-bearing rather than tidy (§3.5j).
+# says the third state is load-bearing rather than tidy.
 old = """            if this.pragma_name_is(pos + 1, name_end, "ts-nocheck")
                 set found: CheckJsDirectiveDisabled"""
 new = """            if this.pragma_name_is(pos + 1, name_end, "ts-nocheck")

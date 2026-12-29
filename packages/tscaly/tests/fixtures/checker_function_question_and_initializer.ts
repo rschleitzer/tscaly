@@ -9,7 +9,7 @@
 // NodeFlagsHasJSDoc — and check_source_element_worker reports
 // `check-jsdoc-comments` and RETURNS for any node that does, one call before this
 // check runs. So no unit can separate the guard from its absence here, the same
-// shape as §3.5cv's `@augments` walk, and it expires with the same slice: the one
+// shape as the `@augments` walk, and it expires with the same slice: the one
 // that ports the JSDoc comment check.
 //
 // ★ The second function is the negative half of the FIRST term: an optional

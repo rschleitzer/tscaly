@@ -1,5 +1,5 @@
 // Slice 54. A DEFERRED WITNESS, in checker_variable_block_scoped_deferred's
-// shape (§3.5cx): it proves nothing today and is here so that the slice which
+// shape: it proves nothing today and is here so that the slice which
 // ports the expression dimension measures this term instead of discovering it as
 // a diff.
 //
@@ -20,7 +20,7 @@
 // record_unported keeps the FIRST report, and the walk is in source order — so
 // with `N` declared above, the innocent `const a = 1` would report
 // `get-symbol-of-declaration` and this unit would say nothing about the term it
-// exists for (§3.5cw's shadowed-by-the-walk shape). An ambient namespace hoists,
+// exists for (the shadowed-by-the-walk shape). An ambient namespace hoists,
 // so the reference resolves `N.a` either way.
 declare namespace P { const g = N.a; }
 declare namespace Q { const h = N["a"]; }

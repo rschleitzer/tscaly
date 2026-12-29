@@ -38,7 +38,7 @@
 # is dry-run against a copy of the tree before the first build is spent (slice 57),
 # and the restore is proven with `cmp` and survives a kill (slice 58).
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice62.sh 2>&1 | tee /tmp/battery62.log
@@ -429,7 +429,7 @@ cat > "$PATCHDIR/g12.py" <<'PY'
 import sys
 p = sys.argv[1]; s = open(p).read()
 # ★★ get_containing_class MADE TO ANSWER ITS ARGUMENT'S PARENT UNCONDITIONALLY — a
-# walk reduced to one step with no predicate, which is the mistranslation §3.9d exists
+# walk reduced to one step with no predicate, which is the mistranslation the rule exists
 # to prevent. The report then never fires: a method signature's parent is the type
 # literal, non-null, so the port reads *there is a containing class* for every method
 # in the corpus. Ungated on diagcheck by construction; the number is the row.
@@ -521,7 +521,7 @@ cat > "$PATCHDIR/g17.py" <<'PY'
 import sys
 p = sys.argv[1]; s = open(p).read()
 # ★★★ checkGrammarProperty's AMBIENT BRANCH REMOVED, and this row is EXPECTED to move
-# nothing — §3.5v row 2, UNREACHABLE, with the argument in the code beside it. Every
+# nothing, UNREACHABLE, with the argument in the code beside it. Every
 # reachable container arm RETURNS the moment there is an initializer, and
 # check_ambient_initializer returns at its own first line when there is not. So the
 # call can only ever be entered for a property with no initializer, where it does
@@ -583,7 +583,7 @@ p = sys.argv[1]; s = open(p).read()
 # TS1246 belongs. Against g19 (not against the baseline) the only difference is the
 # code, and diagcheck goes red: the branch that no fixture can reach is measured
 # after all, and the measurement needed a premise rather than a fixture. That is the
-# distinction §3.5v draws between UNCOVERED and UNREACHABLE, made with two rows.
+# distinction the rule draws between UNCOVERED and UNREACHABLE, made with two rows.
 old = """        this.record_unported("check-exports-on-merged-declarations", KindInterfaceDeclaration)
     }"""
 new = """        this.check_source_elements(AstNode.member_list_of(node))

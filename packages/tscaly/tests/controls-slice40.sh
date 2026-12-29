@@ -36,7 +36,7 @@
 #   c16..c17  IsBindingPattern's two kinds. ★These two are NOT scoped to this
 #             arm: is_binding_pattern also serves the variable-declaration and
 #             binding-element arm, so each row counts both callers. Labelled
-#             rather than dressed up, for the reason §3.5 keeps insisting on —
+#             rather than dressed up, for the reason the rule keeps insisting on —
 #             a row whose scope is wider than its title is a wrong number
 #             wearing a right one's clothes.
 #
@@ -51,13 +51,13 @@
 #             measured rather than argued.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice40.sh 2>&1 | tee /tmp/battery40.log
 #
 # 1 baseline + 18 controls + 1 verifying run = 20 runs, about 10 minutes on an idle
 # box. ★It took FIVE HOURS on the box that first ran it, and the reason is
-# §3.5ck: a stage-2 artifact tree had just been created and deleted under
+# known: a stage-2 artifact tree had just been created and deleted under
 # packages/, and the machine's own indexer and endpoint-protection agent were
 # still chewing through it at load average 12. A control's VERDICT is a count and
 # survives that; its timing does not.

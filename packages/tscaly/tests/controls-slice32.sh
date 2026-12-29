@@ -14,7 +14,7 @@
 # default arm does, and the reference's arm differs from it only in restoring
 # `inAssignmentPattern` BEFORE the descent instead of after. That field has one
 # reader in binder.go, bindDestructuringAssignmentFlow, reached only from the
-# BinaryExpression arm, which is unported: §3.5v's *unmodelled*. This arm was
+# BinaryExpression arm, which is unported: the rule's *unmodelled*. This arm was
 # the stated reason to postpone the object literal for two slices, and its cost,
 # measured, is zero. c14 is the same verdict one level down — the extra
 # container bit a method of an object literal carries is read only by the flow
@@ -34,7 +34,7 @@
 # METHOD of the same name (binder_object_property_excludes.ts).
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice32.sh 2>&1 | tee /tmp/battery32.log
 #

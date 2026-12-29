@@ -14,7 +14,7 @@
 // rather than continuing), and an AMBIENT non-const enum whose members are
 // COMPUTED rather than auto-numbered.
 //
-// ★ §3.5ap from the other side: a fixture that contains a construct is not a
+// ★ The rule from the other side: a fixture that contains a construct is not a
 // fixture that reaches it, and a control is what says which one you wrote.
 enum P { A = (1 + 2), B = 1 + "x", C = -1 >>> 0, D = 4294967296 | 0, E = Infinity, F = NaN, G = 1 << 33 }
 enum Q { NaN, Infinity = 2 }

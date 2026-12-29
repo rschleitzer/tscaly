@@ -6,7 +6,7 @@
 //
 // ★ The third row was `global-object-property-augment` and then
 // `report-nonexistent-property` until slice 127, and its note was this chapter's
-// statement about §3.11: a name absent from the members table cannot be REPORTED
+// statement about the rule: a name absent from the members table cannot be REPORTED
 // absent without `globalObjectType`. The augment landed, so the port now emits the
 // same TS2339 on `missingMember` that the reference does — the row is kept because
 // it is the POSITIVE control for the other two.

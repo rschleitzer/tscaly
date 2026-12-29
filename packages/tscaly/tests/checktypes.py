@@ -20,7 +20,7 @@
 #                <type>`; the numbers parse; a type string is never empty; a
 #                diagnostic code is positive.
 #   SPANS        0 <= pos <= end <= len(file). A span outside the file is the
-#                class §3.5bw records for an approximated one: a wrong answer that
+#                class the rule records for an approximated one: a wrong answer that
 #                looks like a right one.
 #   ORDER        every C line precedes every T line, and the C lines are
 #                nondecreasing in pos. The first is the dump's own layout; the

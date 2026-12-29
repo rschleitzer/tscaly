@@ -22,7 +22,7 @@
 # recorded verdicts are stage 1's.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice93.sh 2>&1 | tee /tmp/battery93.log
@@ -135,7 +135,7 @@ flowpin_of() {
 # WHITESPACE, the stage-2 corpus holds one unit whose name contains a space, and
 # from it onward the `-n 2` pairing shifts by one — which redirects the dumper's
 # stdout INTO A CORPUS FILE. Invisible at stage 1, where no unit path has a space.
-# See §3.5eu finding nine.
+#
 flowgate() {
   local i=0 u
   rm -rf "$WORK/flowout" "$WORK/pairs"; mkdir -p "$WORK/flowout"
@@ -556,7 +556,7 @@ new = """        let end AstNode.end_flow_node_of(fn)
 P['h26'] = ('''# The two reachable report arms SWAPPED. PREDICTION: DIAGPIN RED on
 # flowwalk_return_paths — a `never` return type answers TS2355 and an unannotated
 # fall-off answers TS2534. A `switch` with no subject is an ORDERED chain and the
-# order is the answer (§3.5u); this row is that sentence measured.''',
+# order is the answer; this row is that sentence measured.''',
 '''old = """        if (ty.flags & TypeFlagsNever) <> 0
         {
             this.error_on_node(error_node, DiagA_function_returning_never_cannot_have_a_reachable_end_point)

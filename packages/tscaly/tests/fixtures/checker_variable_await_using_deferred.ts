@@ -9,7 +9,7 @@
 // IsInTopLevelContext, IsEffectiveExternalModule and a related-info attachment.
 // The tag is the unit's FIRST report, which is what makes this unit useful — in
 // any file that also holds an ordinary declaration the walk reports first and
-// shadows it (§3.5cw's shadowed-by-the-walk shape).
+// shadows it (the shadowed-by-the-walk shape).
 //
 // ★★ AND THE DEFERRAL ANSWERS **TRUE**, so the block-scoped statement check below
 // it does not run. That direction is deliberate: answering false could put a

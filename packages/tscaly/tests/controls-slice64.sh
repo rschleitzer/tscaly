@@ -64,13 +64,13 @@
 # ★★ AND THE THIRD RUN TOOK TWICE AS LONG AS THE FIRST FOR THE SAME 31 ROWS AND THE
 # SAME VERDICTS — 22 min against 44 — because four stage-2 runs had created and deleted
 # ~450 000 artifact files in between and the box's indexer never caught up. That is
-# §3.5ck's tax, arriving in a suite that does not name it.
+# the tax, arriving in a suite that does not name it.
 #
 # ★ ORDER, and it follows from the two paragraphs above: **battery BEFORE the
 # before/after arithmetic.** A fixture correction changes the corpus, which invalidates
 # the `before` snapshot — so taking the arithmetic first means taking it twice.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1, ~12 s
 #   packages/tscaly/tests/controls-slice64.sh 2>&1 | tee /tmp/battery64.log   # ~90 s
@@ -323,7 +323,7 @@ p = sys.argv[1]; s = open(p).read()
 # name before doing anything else, so `on_node(decl)` and `on_node(decl.Name())` are
 # the SAME RANGE for every declaration there is, bare name or destructuring pattern
 # (`for (var [e2] = 1 in {})` in the fixture is the line that shows the pattern case
-# too). This is §3.5v's fourth kind — two spellings that provably coincide — and the
+# too). This is the fourth kind — two spellings that provably coincide — and the
 # reference's choice is kept because it is the reference's, not because this port can
 # tell the difference.
 old = """                return this.grammar_error_on_node(AstNode.name_of(first), DiagThe_variable_declaration_of_a_for_in_statement_cannot_have_an_initializer)"""
@@ -726,7 +726,7 @@ p = sys.argv[1]; s = open(p).read()
 # things, which is why it is a row of its own rather than a duplicate of g26 and g27.
 # The clause walk finds an empty list and stops, and the error range's end falls back to
 # the clause's End because its statement step reads the same accessor. **A narrowed
-# accessor answers a well-formed WRONG answer**, §3.5bk, and here the wrongness is a
+# accessor answers a well-formed WRONG answer**, and here the wrongness is a
 # missing walk in one caller and a wrong span in the other.
 old = """            when cc: CaseClause
                 return cc.statements
@@ -784,7 +784,7 @@ p = sys.argv[1]; s = open(p).read()
 # ★★★ g30 PLUS THE TS1103 REPORT'S CODE SWAPPED. Against g30 — not against the
 # baseline — the only difference is the diagnostic number, and diagcheck goes red: a
 # report no fixture can reach is measured after all, and the measurement needed a
-# PREMISE rather than a fixture. §3.5v's distinction between UNCOVERED and UNREACHABLE,
+# PREMISE rather than a fixture. The distinction between UNCOVERED and UNREACHABLE,
 # made with two rows.
 old = """        this.record_unported("check-function-or-constructor-symbol", AstNode.kind_of(node))
     }"""

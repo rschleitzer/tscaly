@@ -2,7 +2,7 @@
 // since slice 52 — checkCollisionsForDeclarationName, ported in slice 59 for the
 // class, enum and module arms and never called from here.
 //
-// ★★★ IT IS §3.5v's FIRST ROW ARRIVING THROUGH THE BATTERY. The control that removes
+// ★★★ IT IS THE FIRST ROW ARRIVING THROUGH THE BATTERY. The control that removes
 // the call came back silent against the whole corpus, and the discriminating text is
 // one line: a top-level function named `require` in a MODULE, which is what
 // checkCollisionWithRequireExportsInGeneratedCode reserves (TS2441). Neither of the

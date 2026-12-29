@@ -40,7 +40,7 @@
 # ★★ ONE SENTENCE FOR WHAT IS NOT A ROW: reportCircularityError's ALIAS branch (TS2303)
 # is written and has NO local gate — the shape that reaches it is `import a = b` whose
 # own check stops one wall earlier, at `import-equals-internal-target`. A fixture that
-# contains a construct is not a fixture that reaches it (§3.5ap), so none was kept.
+# contains a construct is not a fixture that reaches it, so none was kept.
 #
 # ★★★ THE VERDICTS — THIRTEEN OF EIGHTEEN GATE, measured on ONE corpus (1 349 cases /
 # 1 602 units, baseline diagcheck 1 601 consistent / 694 speaking / 1 795 diagnostics,
@@ -61,7 +61,7 @@
 # type-only WALK is always one iteration (g05, g06 remove a distinction only a chain can
 # show), the VALUE fork's false side is never taken because unknownSymbol's flags are
 # SymbolFlagsAll (g04), and `les` and `symbol` differ only for an EXPORTED alias (g10).
-# §3.5v's "no input in either corpus", and `stops.sh` says so in advance.
+# The "no input in either corpus", and `stops.sh` says so in advance.
 #
 # ★★★ THE FIFTH, g14, IS THE INTERESTING ONE AND IT IS NOT A HOLE: the errorTypes cache's
 # product is IDENTITY, and nothing this port compares can see it. Two fresh types carrying

@@ -35,7 +35,7 @@
 # diagcheck's BIN at it, leaves tests/out alone, restores the source and PROVES the
 # restore with `cmp`.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice55.sh 2>&1 | tee /tmp/battery55.log
@@ -485,7 +485,7 @@ s = open(p).read()
 # ★★ THE COVERAGE CLAIM FROM THE OTHER SIDE, and it must print slice 54's
 # baseline to the digit: with KindParameter off the ported list the arm is never
 # entered, every parameter reports `check 170` again, and diagcheck returns to
-# what §3.5cy measured. UNGATED by construction — the row is the difference
+# what the rule measured. UNGATED by construction — the row is the difference
 # between the two numbers.
 old = """        if k = KindParameter
             return true

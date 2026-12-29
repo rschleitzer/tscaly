@@ -32,7 +32,7 @@
 #                    so a command names a script of the repository as a
 #                    reader standing in the directory would:
 #                    ../../../packages/tscaly/tools/bench/mkscenario.py.
-#                    Of book/ the tree has, as copies, the set document,
+#                    Of book/ the tree has, as copies, the set documents,
 #                    tools/, style/ and, where the copy of the outfit is
 #                    laid, docbook/ (so ../../tools/names.py runs there),
 #                    and not the chapters and their templates.

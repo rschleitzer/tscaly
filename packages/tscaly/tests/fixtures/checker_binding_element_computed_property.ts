@@ -7,7 +7,7 @@
 // the top of checkVariableLikeDeclaration stays out of reach for all three kinds
 // that reach that function today, and its owner is the PropertyDeclaration arm.
 // What CAN be computed is the binding element's PROPERTY name: `{[k]: v} = o` has
-// propertyName `[k]` and name `v`. §3.5cz reassigned both branches to the binding
+// propertyName `[k]` and name `v`. The rule reassigned both branches to the binding
 // element and was out by one; this file is the half that was right.
 //
 // ★★ THE TAG IS `check-computed-property-name` AND IT IS FIRST BY ONE LINE. The

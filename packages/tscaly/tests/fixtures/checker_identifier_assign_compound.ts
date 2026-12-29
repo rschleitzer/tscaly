@@ -12,7 +12,7 @@
 // neither, because `check-postfix-unary-expression` and
 // `check-prefix-unary-expression` are rows and the identifier under them is never
 // checked at all. The chapter that decides the report is ported and the chapter
-// that WALKS to it is not — which is exactly the asymmetry §3.5ce names, and the
+// that WALKS to it is not — which is exactly the asymmetry the rule names, and the
 // stop log is where it is visible.
 //
 // ★ `b = b << 1` is the compound-LIKE shape isInCompoundLikeAssignment asks about:

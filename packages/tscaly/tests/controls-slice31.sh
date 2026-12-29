@@ -26,7 +26,7 @@
 # again. Neither could be seen while the other stood. c35 breaks the store and c23
 # the caller's answer, so the two halves are measured separately.
 #
-# ★★ TWO ROWS ARE EXPECTED UNGATED and each names which of §3.5v's four reasons it
+# ★★ TWO ROWS ARE EXPECTED UNGATED and each names which of the four reasons it
 # is. c33 (a signed numeric computed name keeps its sign) is *unreachable*: the
 # name is computed correctly and the unit then stops at the PrefixUnaryExpression's
 # own bind arm, which is unported. c20 (an alias target must be an IDENTIFIER) is
@@ -45,7 +45,7 @@
 # raises the answer to ConstEnumOnly, because that arm assigns unconditionally.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice31.sh 2>&1 | tee /tmp/battery31.log
 #

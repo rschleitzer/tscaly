@@ -220,15 +220,15 @@ typepin_of() {
 # ★ It needs no oracle: it is our side against our side, which is what a control
 # battery measures. The yardstick's own agreement is run.sh's job.
 #
-# ★ NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu finding
-# nine's two reasons: one stage-2 unit's path contains a SPACE, which shifts an
+# ★ NUL-delimited and concatenated through `find | xargs cat`, for the
+#  two reasons: one stage-2 unit's path contains a SPACE, which shifts an
 # `xargs -n 2` pairing and redirects the dumper's stdout into a CORPUS FILE, and a
 # glob over 17 552 files is *Argument list too long*.
 # ★★★ THE FIVE CORPUS GATES READ ONE DUMPER PASS (2026-09-02). Each of them used to
 # spawn its own process per unit — five parses, five binds, five checks of every unit
 # per row, and five files per unit written and deleted again, which on a 27-row
 # battery is about 200 000 file events for the box's endpoint protection to scan
-# (§3.5ck). `tscaly_types --gates` prints the type dump and the four event logs off
+#. `tscaly_types --gates` prints the type dump and the four event logs off
 # ONE checker run, separated by `==== TSCALY-SECTION <name>` lines; `gates_pass`
 # runs it once per CHUNK (`tscaly_types --gates --batch`, harness.run_batch) and
 # splits the five sections into the same `<name>.all` files the gates always read,
@@ -303,7 +303,7 @@ typegate() {
 # pairing shifts by one — so `> "$2"` redirects the dumper's stdout INTO A CORPUS
 # FILE and half the tree is replaced by `cannot read …/rout/009997`. It is
 # invisible at stage 1, where no unit path has a space, which is why the pattern
-# survived several slices. See §3.5eu finding nine.
+# survived several slices.
 relgate() {
   local n rel no cna
   n=$(grep -c '^A ' "$WORK/rel.all")
@@ -322,7 +322,7 @@ relgate() {
 # differently moves TRUE against FALSE; a comparison that starts stopping moves
 # COULD-NOT-ANSWER; and a wrong arm number or a wrong flag word moves only the
 # CHECKSUM. ★★★The pair list is NUL-delimited and the concatenation goes through
-# `find | xargs cat` for §3.5eu finding nine's two reasons: one stage-2 unit's path
+# `find | xargs cat` for the two reasons: one stage-2 unit's path
 # contains a SPACE, which shifts an `xargs -n 2` pairing and redirects the dumper's
 # stdout into a CORPUS FILE, and `cat "$WORK"/kout/*` is *Argument list too long* at
 # 17 552 files — a gate that cannot RUN and a gate that cannot FAIL print the same
@@ -350,8 +350,8 @@ kindgate() {
 # arm from an arm with no input, which is the KINDPIN's argument arriving in a
 # second chapter.
 #
-# ★ NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu finding
-# nine's two reasons: one stage-2 unit's path contains a SPACE, which shifts an
+# ★ NUL-delimited and concatenated through `find | xargs cat`, for the
+#  two reasons: one stage-2 unit's path contains a SPACE, which shifts an
 # `xargs -n 2` pairing and redirects the dumper's stdout into a CORPUS FILE, and
 # `cat "$WORK"/fout/*` is *Argument list too long* at 17 552 files.
 forkgate() {
@@ -373,7 +373,7 @@ forkgate() {
 # diff: a call site that stops being wired moves the ROW count; an arm that answers
 # differently moves RESOLVED against COULD-NOT-ANSWER; a singleton returned where a
 # candidate belongs moves UNTYPED or ERROR; and a wrong arity column moves only the
-# CHECKSUM. ★NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu
+# CHECKSUM. ★NUL-delimited and concatenated through `find | xargs cat`.5eu
 # finding nine's two reasons.
 callgate() {
   local n res cna unt err

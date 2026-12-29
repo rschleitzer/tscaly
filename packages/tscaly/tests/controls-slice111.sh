@@ -14,7 +14,7 @@
 #        `() => void | undefined` for `(() => void) | undefined` — a DIFFERENT TYPE,
 #        not a formatting slip. The note it replaced was a containment proof over what
 #        was PORTED (*"the only constituents reachable here are the keyword and literal
-#        arms"*) and this slice's own object arm invalidated it. §3.5p.
+#        arms"*) and this slice's own object arm invalidated it.
 #   g02  a null signature list read as a FAILURE instead of as the empty list, which
 #        is what get_signatures_of_structured_type answers for every type literal that
 #        has no call signature. Fourteen units printed NOTHING for those nodes, with no
@@ -22,7 +22,7 @@
 #   g03  the alias arm removed: `type T = { x: number }` printing `{ x: number; }`
 #        where the reference prints `T`. The slot was deferred with the reason *"its
 #        reader is typeToString's alias arm, which reports"* — true until this slice
-#        made that arm answer. §3.5as.
+#        made that arm answer.
 #   g09  `filterType(propertyType, !Undefined)` called the IDENTITY in a comment
 #        written in the same commit as the call that disproved it: an OPTIONAL
 #        method's type is a UNION, so the unfiltered type reached getReducedType's
@@ -35,7 +35,7 @@
 # the oracle.** The TYPEPIN and the TYPEGATE (slice 109) come closest and they are
 # our side against our side: they would have held every one of these four steady.
 #
-# ★★★ ONE SENTENCE REPLACES FIVE ROWS, which is §3.5v-budget's rule met with a
+# ★★★ ONE SENTENCE REPLACES FIVE ROWS, which is the rule met with a
 # measurement: **the `typeof` family's IMPORT half has zero input this port can
 # reach.** symbolToTypeNode's ImportTypeNode branch needs the chain's root to be an
 # external module symbol, and getting there needs a module specifier —

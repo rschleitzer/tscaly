@@ -7,8 +7,8 @@
 //	C <pos> <end> <code>                 one line per checker diagnostic
 //	T <kind> <pos> <end> <typeString>    one line per node the type walk asks about
 //
-// ★★★ WHY IT IS A SEPARATE ARTIFACT, one phase later than §3.5bd's argument for
-// the jsdoc dump and §3.5bv's for the symbols one: a TYPE is not in the tree and
+// ★★★ WHY IT IS A SEPARATE ARTIFACT, one phase later than the argument for
+// the jsdoc dump and the for the symbols one: a TYPE is not in the tree and
 // not on a symbol. It is computed on demand, memoised inside the checker, and
 // never written back — so with four artifacts a port that computes NO types and a
 // port that computes WRONG ones compare exactly equal, in both directions. The
@@ -21,7 +21,7 @@
 //
 // The reference's checker needs a Program, not a file: `checker.NewChecker` takes
 // an interface of some forty methods (module resolution, project references, emit
-// host questions). The suite's unit of comparison is ONE FILE (§3.5ac), and every
+// host questions). The suite's unit of comparison is ONE FILE, and every
 // other oracle here parses one file and hands it on. So this oracle implements
 // that interface as a stub over a fixed file set — the lib files plus the unit —
 // and answers the resolution questions with nothing. Consequences, all of them
@@ -40,7 +40,7 @@
 // is therefore the committed choice, with two conditions attached: the delta is a
 // measured 3 % and not a guess, and switching the set later moves every number
 // but does NOT change the artifact's FORMAT — which is the expensive kind of
-// change (§3.5ac, the case→unit move that invalidated three sections of numbers).
+// change (the case→unit move that invalidated three sections of numbers).
 //
 // ★★★ THE TYPE WALK'S EXCLUSIONS ARE LOAD-BEARING AGAINST A CRASH, not a filter
 // for readability. `GetTypeAtLocation` at EVERY node panics, and the reference's
@@ -82,7 +82,7 @@
 // reparsed JSDoc type, whose Parent is nil, and getAliasSymbolForTypeNode reads
 // it. It is not the stub program's doing — a Parent is parse-time state, and a
 // walk of the whole tree finds NO nil parent, because the node lives in the
-// `full_signature` slot that ForEachChild deliberately does not visit (§3.5ao).
+// `full_signature` slot that ForEachChild deliberately does not visit.
 // The shape is bounded: an interface METHOD in a .js file, with any @type; a
 // function declaration, a `declare class` method and the same source as .ts are
 // all fine.

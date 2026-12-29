@@ -1,5 +1,5 @@
 // Slice 60. checkTypeParametersNotReferenced — a fixture that produces NO
-// diagnostic of ours, and §3.5ap's rule applied on purpose: a fixture that gates
+// diagnostic of ours, and the rule applied on purpose: a fixture that gates
 // nothing is invisible until a control aims at it.
 //
 // ★★★ WHAT IT MEASURES IS THE WALK, NOT THE REPORT. The reference answers TS2744

@@ -432,7 +432,7 @@ rm -f "$OUT/.built-from-patched-tree"
 # with a sharper one of its own: checkGrammarArrowFunction's FIRST report fires
 # only in a `.mts` or `.cts` file, so the extension IS the input. With the glob at
 # `*.ts` a fixture carrying it was invisible to every yardstick here, and the only
-# witness left would have been a submodule case — which §3.5cw's rule says is a
+# witness left would have been a submodule case — which the rule says is a
 # gate that can move under a pin bump. Both sides derive the script kind from the
 # unit's NAME already, and `.mts` clamps to TS on both.
 #
@@ -499,7 +499,7 @@ while IFS= read -r f; do cases+=("$f"); done < <(
 # `run.db` — and with it the only per-unit record of what the PARENT tree
 # answered. Slice 190 lost a stage-2 baseline exactly here: the FAIL set had been
 # clustered from a stage-2 run, the first stage-1 gate run of the slice overwrote
-# it, and the transition set §3.5go calls for could not be taken by name at the
+# it, and the transition set the rule calls for could not be taken by name at the
 # end without a second nine-minute run. The rule that lesson states — *dump the
 # parent's verdicts BEFORE the first gate run of a slice* — is something the
 # runner can simply do, so it does.

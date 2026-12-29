@@ -53,7 +53,7 @@
 # `4294967296 | 0`, whose answer is 0 with the int32 wrap and 0 without it —
 # `fmod(x, 2^32)` has already done the work, and the wrap only shows on a value
 # whose remainder lands at or above 2^31. **A control aimed at a transformation
-# needs an input the transformation MOVES**, which is §3.5v's *a refuter that
+# needs an input the transformation MOVES**, which is the rule's *a refuter that
 # cannot fire is worse than none* read from the input side rather than the code
 # side.
 #
@@ -86,7 +86,7 @@
 # the ten pin files, compared exactly) or on the stop log, and a row that removes
 # a report and reaches for diagcheck alone measures nothing.
 #
-# Cost, MEASURED rather than estimated (§3.5v-cost's rule about a claim without a
+# Cost, MEASURED rather than estimated (the rule about a claim without a
 # clock): on a stage-1 artifact tree the 26 rows plus baseline took **58 minutes**,
 # i.e. about 2 min 10 s a row — the build dominates, and the whole-corpus gates
 # sweep 1 627 units each. At stage 2 that is 18 000 units a row; do not.

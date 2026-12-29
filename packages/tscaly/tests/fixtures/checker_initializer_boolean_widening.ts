@@ -1,5 +1,5 @@
 // SLICE 72's ONE REACHABLE STOP inside getWidenedLiteralType, and no corpus unit
-// at stage 1 reaches it — which is why this file exists (§3.5ap: a fixture that
+// at stage 1 reaches it — which is why this file exists (a fixture that
 // gates nothing is invisible until a control aims at one).
 //
 // * `let b = true` needs `booleanType` to widen the fresh true type to, and that

@@ -8,7 +8,7 @@
 // 20` and `d 1 169 21 23` — so the input for the fold has been in the corpus since
 // slice 60. It still gates nothing, twice over: the modifiers sit on declaration
 // ZERO, and `in out` is INVARIANCE, the one annotation pair whose whole arm is a
-// return. §3.5v's first row, and its answer is this file.
+// return. The first row, and its answer is this file.
 //
 // ★★ THE MODIFIER IS ON THE SECOND DECLARATION, WHICH IS THE WHOLE POINT. Folding
 // answers `in`; reading declaration zero answers nothing; and because the parent

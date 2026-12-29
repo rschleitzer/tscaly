@@ -10,7 +10,7 @@
 // never meet a function-like ancestor, and TS1107 is dead code that is nonetheless
 // written at the reference's own line.
 //
-// ★★★ THIS IS NOT §3.5v's *uncovered*, and the distinction is the point of the
+// ★★★ THIS IS NOT the rule's *uncovered*, and the distinction is the point of the
 // fixture: no input can lift it, because what stands in the way is a report in
 // another arm. The reference has BOTH lines below; we have neither, and the second
 // one shows why — the whole `w:` statement is a WhileStatement, whose arm this slice

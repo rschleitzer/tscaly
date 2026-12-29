@@ -18,7 +18,7 @@
 # deferral), mergeGlobalSymbol, the UMD GlobalExports merge,
 # addUndefinedToGlobalsOrErrorOnRedeclaration, the two eager resolvedType
 # assignments this port can make, and lookup_globals reading the table. The LIB half
-# is §3.11 and stays reported.
+# is the globals table and stays reported.
 #
 # ★★★ NO NEW INSTRUMENT, AND THAT IS AN ARGUMENT RATHER THAN A SAVING. This slice's
 # product is visible on FOUR instruments that already exist — diagcheck gains two
@@ -31,7 +31,7 @@
 # ★★★ ITERATE AT STAGE 1 AND CONFIRM AT STAGE 2 ONCE — slice 64's rule.
 #
 # Usage (nothing may edit the tree while this runs, and no second harness may own
-# tests/out — §3.5y):
+# tests/out):
 #
 #   packages/tscaly/tests/run.sh                      # stage 1
 #   packages/tscaly/tests/controls-slice104.sh 2>&1 | tee /tmp/battery104.log
@@ -217,7 +217,7 @@ mempin_of() {
 # pairing shifts by one — so `> "$2"` redirects the dumper's stdout INTO A CORPUS
 # FILE and half the tree is replaced by `cannot read …/rout/009997`. It is
 # invisible at stage 1, where no unit path has a space, which is why the pattern
-# survived several slices. See §3.5eu finding nine.
+# survived several slices.
 relgate() {
   local i=0 u
   rm -rf "$WORK/rout" "$WORK/rpairs"; mkdir -p "$WORK/rout"
@@ -244,7 +244,7 @@ relgate() {
 # differently moves TRUE against FALSE; a comparison that starts stopping moves
 # COULD-NOT-ANSWER; and a wrong arm number or a wrong flag word moves only the
 # CHECKSUM. ★★★The pair list is NUL-delimited and the concatenation goes through
-# `find | xargs cat` for §3.5eu finding nine's two reasons: one stage-2 unit's path
+# `find | xargs cat` for the two reasons: one stage-2 unit's path
 # contains a SPACE, which shifts an `xargs -n 2` pairing and redirects the dumper's
 # stdout into a CORPUS FILE, and `cat "$WORK"/kout/*` is *Argument list too long* at
 # 17 552 files — a gate that cannot RUN and a gate that cannot FAIL print the same
@@ -280,8 +280,8 @@ kindgate() {
 # arm from an arm with no input, which is the KINDPIN's argument arriving in a
 # second chapter.
 #
-# ★ NUL-delimited and concatenated through `find | xargs cat`, for §3.5eu finding
-# nine's two reasons: one stage-2 unit's path contains a SPACE, which shifts an
+# ★ NUL-delimited and concatenated through `find | xargs cat`, for the
+#  two reasons: one stage-2 unit's path contains a SPACE, which shifts an
 # `xargs -n 2` pairing and redirects the dumper's stdout into a CORPUS FILE, and
 # `cat "$WORK"/fout/*` is *Argument list too long* at 17 552 files.
 forkgate() {
@@ -780,7 +780,7 @@ A['g24'] = ('''# Symbol.set_exports NOT wired — globalThis carries no exports 
 # PREDICTION: UNGATED, and it is a claim about the FUTURE rather than about today:
 # the slot's reader is a property access on `globalThis`, which needs
 # resolveStructuredTypeMembers over a module symbol. A row that predicts UNGATED and
-# says which slice expires it is a measurement (§3.5be).''',
+# says which slice expires it is a measurement.''',
 '''old = """    procedure set_exports(s: ref[Symbol], t: ref[SymbolTable])
         set s.exports: t"""
 new = """    procedure set_exports(s: ref[Symbol], t: ref[SymbolTable])

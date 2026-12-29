@@ -38,7 +38,7 @@
 # ★ Every patch is dry-run against a COPY of the tree before the battery is spent,
 # which is slice 57's lesson: an anchor that matches twice costs the whole run.
 #
-# Usage (nothing may edit the tree while this runs — §3.5y):
+# Usage (nothing may edit the tree while this runs):
 #
 #   packages/tscaly/tests/run.sh                      # the artifact tree, first
 #   packages/tscaly/tests/controls-slice59.sh 2>&1 | tee /tmp/battery59.log

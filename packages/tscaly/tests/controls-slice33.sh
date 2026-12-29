@@ -30,11 +30,11 @@
 # object literal on each side, and it gated NOTHING — swapping the operands left
 # the dump byte-identical. What is order-sensitive is the B section, which is a
 # bind-order append, so every order fixture carries `eval = <n>` on each side
-# and the strict-mode diagnostics are the witness. §3.5ap: a fixture that gates
+# and the strict-mode diagnostics are the witness. A fixture that gates
 # nothing is invisible until a control aims at it.
 #
 # Usage (it patches the source tree and restores it after every control, so
-# nothing may edit the tree while it runs — §3.5y):
+# nothing may edit the tree while it runs):
 #
 #   packages/tscaly/tests/controls-slice33.sh 2>&1 | tee /tmp/battery33.log
 #
