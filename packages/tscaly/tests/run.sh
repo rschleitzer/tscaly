@@ -3,7 +3,7 @@
 #
 # run.sh — the tscaly yardsticks.
 #
-# FIVE yardsticks over one corpus, all built from the pinned submodule, so
+# Seven yardsticks over one corpus, all built from the pinned submodule, so
 # "green" means our port agrees with the TypeScript compiler's own output and
 # not with an expectation someone typed:
 #
@@ -20,6 +20,9 @@
 #             symbol, several declarations), the file's symbol counter and
 #             classifiable names, and the BIND diagnostics, which live in a
 #             third list of their own (slice 26)
+#   flow      the control flow graph the binder made
+#   checker   the types and the diagnostics of the checker
+#   emit      the JavaScript written for the unit
 #
 # ★★★ THE THIRD ONE IS NOT A SUBSET OF THE SECOND, and that is why it exists.
 # JSDoc nodes are not in the tree the parser yardstick walks: the reference hangs
@@ -222,7 +225,7 @@ mkdir -p "$OUT"
 # affordable: ctl.sh patches `.scaly` files exclusively, so across all 45 controls
 # the four Go binaries are bit-identical, and rebuilding them each time cost 6.2 s
 # a run — a quarter of the battery's whole wall time by the end. The stamp covers
-# everything a rebuild could depend on: the four oracle sources, the submodule's
+# everything a rebuild could depend on: the oracle sources, the submodule's
 # pinned commit, and the Go toolchain's own version string. Anything else moving
 # is not something a rebuild would notice either.
 #

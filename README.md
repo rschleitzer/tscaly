@@ -40,8 +40,8 @@ git submodule update --init packages/tscaly/_submodules/typescript-go
 packages/tscaly/tests/run.sh
 ```
 
-The runner compares the port with the reference unit by unit in six yardsticks
-(scanner, parser, jsdoc, binder, flow, checker) at corpus stage 1.
+The runner compares the port with the reference unit by unit in seven yardsticks
+(scanner, parser, jsdoc, binder, flow, checker, emit) at corpus stage 1.
 
 Stage 2 adds the TypeScript project's own corpus, a submodule of the
 submodule (603 MB, a shallow clone is enough):

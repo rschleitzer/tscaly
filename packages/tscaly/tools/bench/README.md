@@ -51,8 +51,8 @@ text from disk the first time something asks for it.
 the shadow build that the driver yardstick needs (`--batch`).
 
 `TSCALY_CHECKERS` is the number of checkers that check the files in parallel
-(default one). `TSCALY_PROGRESS=1` prints `check <index> <path>` as each file
-is checked, so a run that ends early says how far it came
+(default: what `--checkers` says, else four, one with `--singleThreaded`). `TSCALY_PROGRESS=1` prints `check <index> <path>` as each file
+is checked -- with one checker only (`TSCALY_CHECKERS=1`) --, so a run that ends early says how far it came
 (`grep -c '^check ' vscode.out`). The diagnostics are in the `==== OUTPUT`
 block of `vscode.out`, in pretty format.
 
